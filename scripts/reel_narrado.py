@@ -83,13 +83,21 @@ def transcrever(wav: Path, modelo: str = "small", prompt: str | None = None) -> 
     segs, info = m.transcribe(str(wav), language="pt", word_timestamps=True, vad_filter=True,
                               initial_prompt=prompt or None, condition_on_previous_text=False)
     print(f"  whisper: idioma={info.language} ({info.language_probability:.2f})")
-    palavras = []
+    palavras: list[dict] = []
     for s in segs:
         for w in (s.words or []):
-            t = w.word.strip()
+            t = str(w.word).strip()
             if t:
                 palavras.append({"w": t, "a": float(w.start), "b": float(w.end)})
-    return palavras
+    # junta tokens partidos pelo tokenizer (ex.: "BR" + "-101")
+    juntos: list[dict] = []
+    for p in palavras:
+        pw: str = str(p["w"])
+        if juntos and (pw.startswith("-") or str(juntos[-1]["w"]).endswith("-")):
+            juntos[-1] = {"w": str(juntos[-1]["w"]) + pw, "a": juntos[-1]["a"], "b": p["b"]}
+        else:
+            juntos.append({"w": pw, "a": p["a"], "b": p["b"]})
+    return juntos
 
 
 def agrupar(palavras: list[dict]) -> list[dict]:
@@ -152,14 +160,21 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 def montar(video: Path, voz: Path, ass: Path, dst: Path, dur_audio: float) -> None:
     dur_video = probe_dur(video)
-    pad = max(0.0, dur_audio - dur_video + 0.25)
-    vf = f"ass={ass.relative_to(ROOT)}"
-    if pad > 0.05:
-        vf = f"tpad=stop_mode=clone:stop_duration={pad:.2f}," + vf
-        print(f"  video {dur_video:.1f}s < fala {dur_audio:.1f}s: congela o último quadro +{pad:.1f}s")
+    ratio = dur_audio / dur_video
+    vf = ""
+    # Se a fala for ate ~28% mais longa que o video, desacelera o video para casar
+    # (screen recording tolera; fica melhor que um ultimo quadro congelado).
+    # So acima disso congela o ultimo quadro.
+    if 1.03 < ratio <= 1.28:
+        vf = f"setpts=PTS*{ratio:.4f},"
+        print(f"  video {dur_video:.1f}s < fala {dur_audio:.1f}s: desacelera o vídeo em {ratio:.2f}x")
+    elif ratio > 1.28:
+        pad = dur_audio - dur_video + 0.25
+        vf = f"tpad=stop_mode=clone:stop_duration={pad:.2f},"
+        print(f"  video {dur_video:.1f}s << fala {dur_audio:.1f}s: congela o último quadro +{pad:.1f}s")
     else:
         print(f"  video {dur_video:.1f}s >= fala {dur_audio:.1f}s: corta no fim da fala")
-    vf += ",fps=30,format=yuv420p"
+    vf += f"ass={ass.relative_to(ROOT)},fps=30,format=yuv420p"
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(voz),
         "-filter_complex", f"[0:v]{vf}[v];[1:a]afade=t=out:st={max(0.0, dur_audio - 0.35):.2f}:d=0.35[a]",

@@ -106,11 +106,17 @@ def main() -> int:
     ap.add_argument("--keep", action="store_true")
     ap.add_argument("--limpo", action="store_true",
                     help="sem legendas queimadas: gera a base para a versão com narração")
+    ap.add_argument("--splash", type=float, default=0.0,
+                    help="segundos parado na tela de entrada antes de clicar (0 = abre direto no mapa)")
+    ap.add_argument("--inicio", type=float, default=2.2, help="segundos no mapa antes de ligar a rota")
+    ap.add_argument("--rota", type=float, default=3.4, help="segundos com a rota ligada antes da 1a parada")
+    ap.add_argument("--parada", type=float, default=5.8, help="segundos em cada parada com o player aberto")
+    ap.add_argument("--fim", type=float, default=3.0, help="segundos no modal (i) no fim")
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
 
     port = free_port()
-    url = f"http://127.0.0.1:{port}/#mapa"
+    url = f"http://127.0.0.1:{port}/" + ("" if args.splash > 0 else "#mapa")
     server = subprocess.Popen([sys.executable, "-m", "http.server", str(port), "--bind", "127.0.0.1"],
                               cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.0)
@@ -136,15 +142,21 @@ def main() -> int:
             def mark(txt):
                 marks.append((time.time() - w_first, txt))
 
+            if args.splash > 0:
+                mark("cams-br - camaras publicas com prova de vida")
+                c.drain(args.splash)
+                c.js("(()=>{document.getElementById('splash').click(); return 'entrou'})()")
+                c.drain(0.5)
+
             n_ok = c.js("DATA.filter(x=>stateOf(x)==='ok').length")
             n_all = c.js("DATA.length")
             mark(f"{n_all} camaras publicas - {n_ok} no ar - PR, SC e SP")
-            c.drain(2.2)
+            c.drain(args.inicio)
 
             # modo rota
             c.js("(()=>{document.getElementById('routeChip').click(); return 'rota'})()")
             mark("rota Curitiba > Florianopolis - BR-376 + BR-101")
-            c.drain(3.4)
+            c.drain(args.rota)
             print("rota:", c.js("JSON.stringify({on:ROUTE_ON, cams:DATA.filter(passes).length})"))
 
             for cid, texto in STOPS:
@@ -157,14 +169,14 @@ def main() -> int:
                 c.js(f"""(()=>{{const c=DATA.find(x=>x.id==='{cid}');
                     if(c) openCam(c); return 'abriu';}})()""")
                 mark(texto)
-                c.drain(5.8)
+                c.drain(args.parada)
                 print("  ", texto, "->", c.js("document.getElementById('p-status').textContent"))
                 c.js("(()=>{closePlayer(); return 'fechou'})()")
                 c.drain(0.4)
 
             c.js("(()=>{document.getElementById('infoBtn').click(); return 'info'})()")
             mark("contato no (i) - contatoboralabs@gmail.com")
-            c.drain(3.0)
+            c.drain(args.fim)
             n = len(c.frames)
             print("frames:", n)
             if n < 10:

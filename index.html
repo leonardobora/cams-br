@@ -243,7 +243,9 @@ function openCam(c){
   document.getElementById('p-status').textContent = estado === 'ok'
     ? (st.playlist_age_s != null ? `no ar · imagem de ${st.playlist_age_s} s atrás`
        : st.frame_age_s != null ? `no ar · imagem de ${st.frame_age_s} s atrás` : 'no ar')
-    : estado === 'ext' ? 'externa — não dá para verificar daqui' : 'fora do ar';
+    : estado === 'ext' ? 'externa — não dá para verificar daqui'
+    : c.kind === 'youtube_live' ? 'embed da origem — não dá para verificar daqui'
+    : 'fora do ar';
   const body = document.getElementById('p-body');
   body.innerHTML = '';
   if (frameTimer) { clearInterval(frameTimer); frameTimer=null; }

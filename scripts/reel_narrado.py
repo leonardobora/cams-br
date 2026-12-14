@@ -38,6 +38,7 @@ FIM_FRASE = ".!?:;"
 CORRECOES = [
     (r"G\s*-?\s*Tr[uú]be\b", "GitHub"),
     (r"\bforc[oa]\b", "fork"),
+    (r"\bestrinh[oa]s?\b", "stream"),
     (r"\bGit\s*Hube\b", "GitHub"),
 ]
 

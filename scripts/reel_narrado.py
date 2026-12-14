@@ -129,17 +129,21 @@ def ass_time(t: float) -> str:
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def escrever_ass(grupos: list[dict], dst: Path, total: float) -> None:
-    cab = """[Script Info]
+def escrever_ass(grupos: list[dict], dst: Path, total: float, formato: str = "9x16") -> None:
+    if formato == "16x9":
+        px, py, fs, mv = 1920, 1080, 46, 108
+    else:
+        px, py, fs, mv = 1080, 1920, 54, 430
+    cab = f"""[Script Info]
 ScriptType: v4.00+
-PlayResX: 1080
-PlayResY: 1920
+PlayResX: {px}
+PlayResY: {py}
 WrapStyle: 0
 ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Liberation Sans,54,&H00FFFFFF,&H00FFFFFF,&H800E1116,&H800E1116,1,0,0,0,100,100,0,0,3,16,0,2,70,70,430,1
+Style: Cap,Liberation Sans,{fs},&H00FFFFFF,&H00FFFFFF,&H800E1116,&H800E1116,1,0,0,0,100,100,0,0,3,16,0,2,70,70,{mv},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -189,15 +193,22 @@ def montar(video: Path, voz: Path, ass: Path, dst: Path, dur_audio: float) -> No
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("audio", type=Path, help="gravação da narração (m4a/ogg/wav/mp3)")
-    ap.add_argument("--video", type=Path, default=VIDEO_PADRAO,
-                    help="base 9:16 sem legendas queimadas (default: out/demo-rota-limpo-9x16.mp4)")
-    ap.add_argument("--out", type=Path, default=OUT / "reels-narrado-9x16.mp4")
+    ap.add_argument("--formato", choices=["9x16", "16x9"], default="9x16",
+                    help="9x16 = Reels/Shorts (default); 16x9 = horizontal (LinkedIn/YouTube)")
+    ap.add_argument("--video", type=Path,
+                    help="base sem legendas queimadas (default: out/demo-rota-limpo-<formato>.mp4)")
+    ap.add_argument("--out", type=Path,
+                    help="saida (default: out/reels-narrado-<formato>.mp4)")
     ap.add_argument("--model", default="small", help="modelo do faster-whisper (small/tiny/base)")
     ap.add_argument("--json", action="store_true", help="grava out/narracao-words.json")
     ap.add_argument("--prompt", default=PROMPT_PADRAO,
                     help="vocabulário passado ao whisper (ajuda em GitHub/fork/nomes de rodovia)")
     ap.add_argument("--roteiro", type=Path, help="arquivo com o texto lido; usa como prompt do whisper")
     args = ap.parse_args()
+    if args.video is None:
+        args.video = OUT / f"demo-rota-limpo-{args.formato}.mp4"
+    if args.out is None:
+        args.out = OUT / f"reels-narrado-{args.formato}.mp4"
 
     audio = args.audio.expanduser().resolve()
     if not audio.exists():
@@ -232,7 +243,7 @@ def main() -> int:
     print("[3/4] legendas")
     grupos = agrupar(palavras)
     ass = OUT / "narracao.ass"
-    escrever_ass(grupos, ass, dur_audio)
+    escrever_ass(grupos, ass, dur_audio, args.formato)
 
     print("[4/4] mux + queima das legendas")
     montar(args.video.resolve(), voz, ass, args.out, dur_audio)

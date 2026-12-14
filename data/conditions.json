@@ -1,0 +1,393 @@
+{
+ "source": "DER-PR (WebGIS/WFS)",
+ "source_url": "https://sider.der.pr.gov.br/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=derpr:VGEOOCORRENCIA&outputFormat=application/json",
+ "fetched_at": "2026-12-14T17:44:56+00:00",
+ "count": 8,
+ "occurrences": [
+  {
+   "id": 6032,
+   "road": "PR180",
+   "stretch": "ENTR. PR-566 (P/ ITAPEJARA DO OESTE) - ENTR.PR-483/892 (FCO. BELTRÃO)",
+   "km_start": 493.481,
+   "km_end": 494.881,
+   "type": "DER - Situação de Engenharia Adversa",
+   "situation": "Em fase de Licitação",
+   "cause": "Chuvas prolongadas",
+   "condition": "Tráfego normal",
+   "ends_at": null,
+   "open": true,
+   "lat": -26.070431,
+   "lon": -53.02975,
+   "geometry": "LineString",
+   "nearest": [
+    {
+     "id": "dctv:chapeco_centro",
+     "title": "PANORÂMICA CENTRO CHAPECÓ",
+     "city": "Chapecó",
+     "uf": "SC",
+     "km": 119.9,
+     "online": true,
+     "lat": -27.083591,
+     "lon": -52.617967
+    },
+    {
+     "id": "pdc:foz:ponte-tancredo-neves-sentido-argentina",
+     "title": "Ponte Tancredo Neves - Sentido Argentina em Foz do Iguaçu",
+     "city": "Foz do Iguaçu",
+     "uf": "PR",
+     "km": 162.5,
+     "online": true,
+     "lat": -25.587637,
+     "lon": -54.5623298
+    },
+    {
+     "id": "pdc:foz:ponte-da-integracao-sentido-paraguai",
+     "title": "Ponte da Integração - Sentido Paraguai em Foz do Iguaçu",
+     "city": "Foz do Iguaçu",
+     "uf": "PR",
+     "km": 165.3,
+     "online": true,
+     "lat": -25.5886515,
+     "lon": -54.5917598
+    }
+   ]
+  },
+  {
+   "id": 6256,
+   "road": "PR323",
+   "stretch": "ENTR. PR-317 (MARINGÁ) - INÍCIO PISTA DUPLA",
+   "km_start": 149,
+   "km_end": 149,
+   "type": "DER - Obras na Pista",
+   "situation": "Em Andamento",
+   "cause": "Obras na pista",
+   "condition": "Tráfego normal",
+   "ends_at": null,
+   "open": true,
+   "lat": -23.453863,
+   "lon": -52.011669,
+   "geometry": "Point",
+   "nearest": [
+    {
+     "id": "pdc:paranavai:praca-portugal",
+     "title": "Praça Portugal em Paranavaí",
+     "city": "Paranavaí",
+     "uf": "PR",
+     "km": 61.2,
+     "online": true,
+     "lat": -23.06965,
+     "lon": -52.44072
+    },
+    {
+     "id": "pdc:paranavai:avenida-distrito-federal",
+     "title": "Avenida Distrito Federal em Paranavaí",
+     "city": "Paranavaí",
+     "uf": "PR",
+     "km": 62.0,
+     "online": true,
+     "lat": -23.084465,
+     "lon": -52.4662165
+    },
+    {
+     "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
+     "title": "Avenida Gov. Munhoz da Rocha em Loanda",
+     "city": "Loanda",
+     "uf": "PR",
+     "km": 125.5,
+     "online": false,
+     "lat": -22.93209,
+     "lon": -53.10025
+    }
+   ]
+  },
+  {
+   "id": 6463,
+   "road": "BR376",
+   "stretch": "ENTR. PR-532 (P/CORREIA DE FREITAS) - CALIFÓRNIA",
+   "km_start": 249,
+   "km_end": 254,
+   "type": "DER - Obras na Pista",
+   "situation": "Em Andamento",
+   "cause": "Obras na pista",
+   "condition": "Tráfego normal",
+   "ends_at": null,
+   "open": true,
+   "lat": -23.645476,
+   "lon": -51.374923,
+   "geometry": "LineString",
+   "nearest": [
+    {
+     "id": "pdc:paranavai:praca-portugal",
+     "title": "Praça Portugal em Paranavaí",
+     "city": "Paranavaí",
+     "uf": "PR",
+     "km": 126.2,
+     "online": true,
+     "lat": -23.06965,
+     "lon": -52.44072
+    },
+    {
+     "id": "pdc:paranavai:avenida-distrito-federal",
+     "title": "Avenida Distrito Federal em Paranavaí",
+     "city": "Paranavaí",
+     "uf": "PR",
+     "km": 127.7,
+     "online": true,
+     "lat": -23.084465,
+     "lon": -52.4662165
+    },
+    {
+     "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
+     "title": "Avenida Gov. Munhoz da Rocha em Loanda",
+     "city": "Loanda",
+     "uf": "PR",
+     "km": 193.2,
+     "online": false,
+     "lat": -22.93209,
+     "lon": -53.10025
+    }
+   ]
+  },
+  {
+   "id": 6560,
+   "road": "BR376",
+   "stretch": "ENTR. PR-987 (AC. ORTIGUEIRA) - ENTR. PR-340",
+   "km_start": 349,
+   "km_end": 354,
+   "type": "DER - Obras na Pista",
+   "situation": "Em Andamento",
+   "cause": "Obras na pista",
+   "condition": "Tráfego normal",
+   "ends_at": null,
+   "open": true,
+   "lat": -24.253068,
+   "lon": -50.902045,
+   "geometry": "LineString",
+   "nearest": [
+    {
+     "id": "pdc:paranavai:praca-portugal",
+     "title": "Praça Portugal em Paranavaí",
+     "city": "Paranavaí",
+     "uf": "PR",
+     "km": 204.6,
+     "online": true,
+     "lat": -23.06965,
+     "lon": -52.44072
+    },
+    {
+     "id": "pdc:paranavai:avenida-distrito-federal",
+     "title": "Avenida Distrito Federal em Paranavaí",
+     "city": "Paranavaí",
+     "uf": "PR",
+     "km": 205.6,
+     "online": true,
+     "lat": -23.084465,
+     "lon": -52.4662165
+    },
+    {
+     "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",
+     "title": "Praça do Chafariz/Estação em Porto União",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 217.8,
+     "online": true,
+     "lat": -26.2046,
+     "lon": -51.08698
+    }
+   ]
+  },
+  {
+   "id": 6627,
+   "road": "PR092",
+   "stretch": "PONTE RIO BARIGUI (CURITIBA) - AC. PRINCIPAL ALM. TAMANDARÉ",
+   "km_start": 9.75,
+   "km_end": 14.9,
+   "type": "DER - Obras na Pista",
+   "situation": "Em Andamento",
+   "cause": "Obras na pista",
+   "condition": "Tráfego lento",
+   "ends_at": null,
+   "open": true,
+   "lat": -25.334438,
+   "lon": -49.289442,
+   "geometry": "LineString",
+   "nearest": [
+    {
+     "id": "yt:UClRZWniZ39tsF-LHcevWY1Q",
+     "title": "Aeroporto Afonso Pena (CWB)",
+     "city": "São José dos Pinhais",
+     "uf": "PR",
+     "km": 24.4,
+     "online": true,
+     "lat": -25.5285,
+     "lon": -49.1758
+    },
+    {
+     "id": "pdc:guaratuba:praia-central-2-av-atlantica-restaurante-brisa-do-mar",
+     "title": "Praia Central 2 - Av. Atlântica - Restaurante Brisa do Mar em Guaratuba",
+     "city": "Guaratuba",
+     "uf": "PR",
+     "km": 91.3,
+     "online": true,
+     "lat": -25.87462,
+     "lon": -48.60309
+    },
+    {
+     "id": "pdc:guaratuba:praca-dos-namorados-pague-menos-calcados",
+     "title": "Praça dos Namorados - Pague Menos Calçados em Guaratuba",
+     "city": "Guaratuba",
+     "uf": "PR",
+     "km": 93.2,
+     "online": true,
+     "lat": -25.8731035,
+     "lon": -48.5772515
+    }
+   ]
+  },
+  {
+   "id": 6629,
+   "road": "PRC476",
+   "stretch": "ENTR. PR-835 (AC. PONTE DOMICIO SCARAMELLA) - ENTR PRC-466 (PONTE MANOEL RIBAS)",
+   "km_start": 363,
+   "km_end": 363.4,
+   "type": "DC - Desastre Naturais",
+   "situation": "A solucionar",
+   "cause": "Chuvas prolongadas",
+   "condition": "Tráfego meia pista",
+   "ends_at": null,
+   "open": true,
+   "lat": -26.212361,
+   "lon": -51.09391,
+   "geometry": "LineString",
+   "nearest": [
+    {
+     "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",
+     "title": "Praça do Chafariz/Estação em Porto União",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 1.1,
+     "online": true,
+     "lat": -26.2046,
+     "lon": -51.08698
+    },
+    {
+     "id": "pdc:uniaodavitoria:ponte-jose-richa",
+     "title": "Ponte José Richa em União da Vitória",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 2.3,
+     "online": true,
+     "lat": -26.2272154,
+     "lon": -51.0782038
+    },
+    {
+     "id": "pdc:uniaodavitoria:morro-da-cruz",
+     "title": "Morro da Cruz em Porto União",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 6.4,
+     "online": true,
+     "lat": -26.2406,
+     "lon": -51.03798
+    }
+   ]
+  },
+  {
+   "id": 6613,
+   "road": "PRC466",
+   "stretch": "ENTR. BR-153 - RIO IGUAÇU (PONTE M. RIBAS) (UNIÃO DA VITÓRIA)",
+   "km_start": 429.9,
+   "km_end": 432.83,
+   "type": "DC - Desastre Naturais",
+   "situation": "A solucionar",
+   "cause": "Chuvas prolongadas",
+   "condition": "Tráfego apenas de veículos leves",
+   "ends_at": null,
+   "open": true,
+   "lat": -26.217295,
+   "lon": -51.107007,
+   "geometry": "LineString",
+   "nearest": [
+    {
+     "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",
+     "title": "Praça do Chafariz/Estação em Porto União",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 2.4,
+     "online": true,
+     "lat": -26.2046,
+     "lon": -51.08698
+    },
+    {
+     "id": "pdc:uniaodavitoria:ponte-jose-richa",
+     "title": "Ponte José Richa em União da Vitória",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 3.1,
+     "online": true,
+     "lat": -26.2272154,
+     "lon": -51.0782038
+    },
+    {
+     "id": "pdc:uniaodavitoria:morro-da-cruz",
+     "title": "Morro da Cruz em Porto União",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 7.4,
+     "online": true,
+     "lat": -26.2406,
+     "lon": -51.03798
+    }
+   ]
+  },
+  {
+   "id": 6628,
+   "road": "PR340",
+   "stretch": "ENTR. PR-151 (B) (CASTRO) - AC. PARQUE ESTADUAL DO GUARTELÁ",
+   "km_start": 226,
+   "km_end": 227,
+   "type": "DC - Desastre Naturais",
+   "situation": "Em Andamento",
+   "cause": "Chuvas prolongadas",
+   "condition": "Tráfego meia pista",
+   "ends_at": null,
+   "open": true,
+   "lat": -24.785068,
+   "lon": -50.023056,
+   "geometry": "LineString",
+   "nearest": [
+    {
+     "id": "yt:UClRZWniZ39tsF-LHcevWY1Q",
+     "title": "Aeroporto Afonso Pena (CWB)",
+     "city": "São José dos Pinhais",
+     "uf": "PR",
+     "km": 118.8,
+     "online": true,
+     "lat": -25.5285,
+     "lon": -49.1758
+    },
+    {
+     "id": "pdc:canoinhas:hotel-petry",
+     "title": "Hotel Petry em Canoinhas",
+     "city": "Canoinhas",
+     "uf": "SC",
+     "km": 159.6,
+     "online": true,
+     "lat": -26.1819822,
+     "lon": -50.3872454
+    },
+    {
+     "id": "pdc:guaratuba:praia-central-2-av-atlantica-restaurante-brisa-do-mar",
+     "title": "Praia Central 2 - Av. Atlântica - Restaurante Brisa do Mar em Guaratuba",
+     "city": "Guaratuba",
+     "uf": "PR",
+     "km": 187.2,
+     "online": true,
+     "lat": -25.87462,
+     "lon": -48.60309
+    }
+   ]
+  }
+ ],
+ "open": 8
+}

@@ -1,0 +1,61 @@
+name: build + deploy (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # a cada 4 h; o build completo leva ~5 min
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # No schedule (e a cada push) o inventario e refeito contra as fontes.
+      # Se alguma fonte bloquear o runner, o deploy cai nos dados versionados
+      # em vez de publicar um JSON meio construido.
+      - name: Atualizar inventario
+        continue-on-error: true
+        run: python3 build.py --uf PR,SC,SP
+
+      - name: Montar _site
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp data/cameras.json data/conditions.json _site/data/
+          touch _site/.nojekyll
+          python3 - <<'EOF'
+          import json, datetime
+          d = json.load(open('_site/data/cameras.json'))
+          print('publicado:', d.get('count'), 'cameras,', d.get('online'), 'no ar,', d.get('generated_at'))
+          EOF
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

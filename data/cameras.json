@@ -1,0 +1,4057 @@
+{
+ "generated_at": "2026-12-14T17:44:56+00:00",
+ "count": 133,
+ "online": 106,
+ "by_uf": {
+  "PR": 33,
+  "SC": 91,
+  "SP": 9
+ },
+ "cameras": [
+  {
+   "id": "pdc:foz:br-277-aduana-ponte-da-amizade",
+   "kind": "embed",
+   "title": "BR - 277 - Aduana Ponte da Amizade em Foz do Iguaçu",
+   "subtitle": "Foz do Iguaçu",
+   "city": "Foz do Iguaçu",
+   "uf": "PR",
+   "lat": -25.5472354,
+   "lon": -54.5834924,
+   "source": "Portal da Cidade Foz do Iguaçu",
+   "source_url": "https://foz.portaldacidade.com/cameras-ao-vivo/br-277-aduana-ponte-da-amizade",
+   "play": {
+    "embed": "https://video.kingcast.com.br/cam.php?c=portaldacidade&cam=fozaduanapontedaamizade&k=c7c6330c0aff&embed=1",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://video.kingcast.com.br/cam.php?c=portaldacidade&cam=fozaduanapontedaamizade&k=c7c6330c0aff&embed=1"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:foz:br-277-sentido-ponte-da-amizade",
+   "kind": "hls",
+   "title": "BR - 277 - Sentido Ponte da Amizade em Foz do Iguaçu",
+   "subtitle": "Foz do Iguaçu",
+   "city": "Foz do Iguaçu",
+   "uf": "PR",
+   "lat": -25.5472354,
+   "lon": -54.5834924,
+   "source": "Portal da Cidade Foz do Iguaçu",
+   "source_url": "https://foz.portaldacidade.com/cameras-ao-vivo/br-277-sentido-ponte-da-amizade",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/fozsentidopontedaamizade01.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/V2tjeGMyRXhjRmhQU0dST1lWUldlbGxxU210alJtdDVVbTA1YVUwd05IZFVSekZQWkcxS1ZFNVhiR3BhZWpBNStS/16:9/aHR0cHM6Ly8rMQ==/fozsentidopontedaamizade01.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/fozsentidopontedaamizade01.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:foz:ponte-tancredo-neves-sentido-argentina",
+   "kind": "hls",
+   "title": "Ponte Tancredo Neves - Sentido Argentina em Foz do Iguaçu",
+   "subtitle": "Foz do Iguaçu",
+   "city": "Foz do Iguaçu",
+   "uf": "PR",
+   "lat": -25.587637,
+   "lon": -54.5623298,
+   "source": "Portal da Cidade Foz do Iguaçu",
+   "source_url": "https://foz.portaldacidade.com/cameras-ao-vivo/ponte-tancredo-neves-sentido-argentina",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/fozpontetancredoneves.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/Wkcxc2ExcFhPSGROYVRWellqSmtjRmt5Um05aU0wNHdURzFPZG1KVE5XbGpaejA5KzM=/16:9/YUhSMGNITTZMeTg9K1o=/fozpontetancredoneves.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/fozpontetancredoneves.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:foz:ponte-da-amizade-sentido-brasil",
+   "kind": "embed",
+   "title": "Ponte da Amizade - Sentido Brasil em Foz do Iguaçu",
+   "subtitle": "Foz do Iguaçu",
+   "city": "Foz do Iguaçu",
+   "uf": "PR",
+   "lat": -25.5094843,
+   "lon": -54.5994892,
+   "source": "Portal da Cidade Foz do Iguaçu",
+   "source_url": "https://foz.portaldacidade.com/cameras-ao-vivo/ponte-da-amizade-sentido-brasil",
+   "play": {
+    "embed": "https://video.kingcast.com.br/cam.php?c=portaldacidade&cam=fozpontedaamizadesentidobrasil&k=27ff35d412d7&embed=1",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://video.kingcast.com.br/cam.php?c=portaldacidade&cam=fozpontedaamizadesentidobrasil&k=27ff35d412d7&embed=1"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:foz:ponte-da-amizade-sentido-paraguai",
+   "kind": "embed",
+   "title": "Ponte da Amizade - Sentido Paraguai em Foz do Iguaçu",
+   "subtitle": "Foz do Iguaçu",
+   "city": "Foz do Iguaçu",
+   "uf": "PR",
+   "lat": -25.5094843,
+   "lon": -54.5994892,
+   "source": "Portal da Cidade Foz do Iguaçu",
+   "source_url": "https://foz.portaldacidade.com/cameras-ao-vivo/ponte-da-amizade-sentido-paraguai",
+   "play": {
+    "embed": "https://video.kingcast.com.br/cam.php?c=portaldacidade&cam=fozpontedaamizadesentidoparaguai&k=31d92ae9b60c&embed=1",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://video.kingcast.com.br/cam.php?c=portaldacidade&cam=fozpontedaamizadesentidoparaguai&k=31d92ae9b60c&embed=1"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:foz:ponte-da-integracao-sentido-paraguai",
+   "kind": "hls",
+   "title": "Ponte da Integração - Sentido Paraguai em Foz do Iguaçu",
+   "subtitle": "Foz do Iguaçu",
+   "city": "Foz do Iguaçu",
+   "uf": "PR",
+   "lat": -25.5886515,
+   "lon": -54.5917598,
+   "source": "Portal da Cidade Foz do Iguaçu",
+   "source_url": "https://foz.portaldacidade.com/cameras-ao-vivo/ponte-da-integracao-sentido-paraguai",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/fozpontedaintegracao.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/ZG1sa1pXOHdNaTVzYjJkcFkyRm9iM04wTG1OdmJTNWljZz09K1o=/16:9/aHR0cHM6Ly8rMQ==/fozpontedaintegracao.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/fozpontedaintegracao.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:guaratuba:av-29-de-abril-grandeur-imoveis",
+   "kind": "hls",
+   "title": "Av. 29 de Abril - Grandeur Imóveis em Guaratuba",
+   "subtitle": "Guaratuba",
+   "city": "Guaratuba",
+   "uf": "PR",
+   "lat": -25.8772498,
+   "lon": -48.5727521,
+   "source": "Portal da Cidade Guaratuba",
+   "source_url": "https://guaratuba.portaldacidade.com/cameras-ao-vivo/av-29-de-abril-grandeur-imoveis",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/29deabril-carnaval.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidadegtba//true/false/Wkcxc2ExcFhPSGROYVRWellqSmtjRmt5Um05aU0wNHdURzFPZG1KVE5XbGpaejA5KzM=/16:9/YUhSMGNITTZMeTg9K1o=/29deabril-carnaval.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/29deabril-carnaval.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 8,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:guaratuba:av-parana-radio-alternativa-879-fm",
+   "kind": "hls",
+   "title": "Av. Paraná - Rádio Alternativa 87.9 FM em Guaratuba",
+   "subtitle": "Guaratuba",
+   "city": "Guaratuba",
+   "uf": "PR",
+   "lat": -25.9002498,
+   "lon": -48.5781854,
+   "source": "Portal da Cidade Guaratuba",
+   "source_url": "https://guaratuba.portaldacidade.com/cameras-ao-vivo/av-parana-radio-alternativa-879-fm",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/torre.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidadegtba//false/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/WVVoU01HTklUVFpNZVRnOSsz/torre.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/torre.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 12,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "yt:UCRS3VpOYLusVv9pkLNVCWGQ",
+   "kind": "youtube_live",
+   "title": "Guaratuba — orla e centro (agregado)",
+   "subtitle": "os 5 pontos no mesmo quadro",
+   "city": "Guaratuba",
+   "uf": "PR",
+   "lat": -25.8828,
+   "lon": -48.5744,
+   "source": "Portal da Cidade Guaratuba (YouTube)",
+   "source_url": "https://guaratuba.portaldacidade.com/cameras-ao-vivo",
+   "play": {
+    "channel": "UCRS3VpOYLusVv9pkLNVCWGQ",
+    "fallback_video": "Md8m7diJaOk",
+    "embed": "https://www.youtube-nocookie.com/embed/Md8m7diJaOk?autoplay=1&mute=1&playsinline=1&rel=0"
+   },
+   "verify": {
+    "channel": "UCRS3VpOYLusVv9pkLNVCWGQ",
+    "video": "Md8m7diJaOk"
+   },
+   "status": {
+    "ok": true,
+    "video": "Md8m7diJaOk",
+    "youtube_title": "🔴 GUARATUBA AO VIVO | Praia Central, Av. Paraná, Praça dos Namorados e Av. 29 de Abril | Câmeras 24h",
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "pdc:guaratuba:praia-central-av-atlantica-restaurante-brisa-do-mar",
+   "kind": "hls",
+   "title": "Praia Central - Av. Atlântica - Restaurante Brisa do Mar em Guaratuba",
+   "subtitle": "Guaratuba",
+   "city": "Guaratuba",
+   "uf": "PR",
+   "lat": -25.8791814,
+   "lon": -48.5674263,
+   "source": "Portal da Cidade Guaratuba",
+   "source_url": "https://guaratuba.portaldacidade.com/cameras-ao-vivo/praia-central-av-atlantica-restaurante-brisa-do-mar",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/brisadomar1.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidadegtba//true/false/Wkcxc2ExcFhPSGROYVRWellqSmtjRmt5Um05aU0wNHdURzFPZG1KVE5XbGpaejA5KzM=/16:9/aHR0cHM6Ly8rMQ==/brisadomar1.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/brisadomar1.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:guaratuba:praia-central-2-av-atlantica-restaurante-brisa-do-mar",
+   "kind": "hls",
+   "title": "Praia Central 2 - Av. Atlântica - Restaurante Brisa do Mar em Guaratuba",
+   "subtitle": "Guaratuba",
+   "city": "Guaratuba",
+   "uf": "PR",
+   "lat": -25.87462,
+   "lon": -48.60309,
+   "source": "Portal da Cidade Guaratuba",
+   "source_url": "https://guaratuba.portaldacidade.com/cameras-ao-vivo/praia-central-2-av-atlantica-restaurante-brisa-do-mar",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/praiacentral2.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidadegtba//false/false/Wkcxc2ExcFhPSGROYVRWellqSmtjRmt5Um05aU0wNHdURzFPZG1KVE5XbGpaejA5KzM=/16:9/aHR0cHM6Ly8rMQ==/praiacentral2.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/praiacentral2.stream/playlist.m3u8"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:guaratuba:praca-rotary-conjunto-praia-central",
+   "kind": "embed",
+   "title": "Praça Rotary - Conjunto Praia Central em Guaratuba",
+   "subtitle": "Guaratuba",
+   "city": "Guaratuba",
+   "uf": "PR",
+   "lat": -25.89262,
+   "lon": -48.56809,
+   "source": "Portal da Cidade Guaratuba",
+   "source_url": "https://guaratuba.portaldacidade.com/cameras-ao-vivo/praca-rotary-conjunto-praia-central",
+   "play": {
+    "embed": "https://cameras.itapoa.digital/n16ip8b7z3",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://cameras.itapoa.digital/n16ip8b7z3"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:guaratuba:praca-dos-namorados-pague-menos-calcados",
+   "kind": "hls",
+   "title": "Praça dos Namorados - Pague Menos Calçados em Guaratuba",
+   "subtitle": "Guaratuba",
+   "city": "Guaratuba",
+   "uf": "PR",
+   "lat": -25.8731035,
+   "lon": -48.5772515,
+   "source": "Portal da Cidade Guaratuba",
+   "source_url": "https://guaratuba.portaldacidade.com/cameras-ao-vivo/praca-dos-namorados-pague-menos-calcados",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/pracadosnamorados.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidadegtba//true/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/V1ZWb1UwMUhUa2xVVkZwTlpWUm5PUT09K1I=/pracadosnamorados.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidadegtba/pracadosnamorados.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:loanda:avenida-brasil",
+   "kind": "embed",
+   "title": "Avenida Brasil em Loanda",
+   "subtitle": "Loanda",
+   "city": "Loanda",
+   "uf": "PR",
+   "lat": -22.926447,
+   "lon": -53.1311776,
+   "source": "Portal da Cidade Loanda",
+   "source_url": "https://loanda.portaldacidade.com/cameras-ao-vivo/avenida-brasil",
+   "play": {
+    "embed": "https://app.camerite.com/embed/815320/undefined/undefined/av-brasil-rua-tokio-sentido-igreja?autoplay=true</a>&sound=true",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://app.camerite.com/embed/815320/undefined/undefined/av-brasil-rua-tokio-sentido-igreja?autoplay=true</a>&sound=true"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
+   "kind": "embed",
+   "title": "Avenida Gov. Munhoz da Rocha em Loanda",
+   "subtitle": "Loanda",
+   "city": "Loanda",
+   "uf": "PR",
+   "lat": -22.93209,
+   "lon": -53.10025,
+   "source": "Portal da Cidade Loanda",
+   "source_url": "https://loanda.portaldacidade.com/cameras-ao-vivo/avenida-gov-munhoz-da-rocha",
+   "play": {
+    "embed": "https://app.camerite.com/embed/815306/undefined/undefined/gov-munhoz-da-rocha-sicoob?autoplay=true&sound=true",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://app.camerite.com/embed/815306/undefined/undefined/gov-munhoz-da-rocha-sicoob?autoplay=true&sound=true"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:loanda:avenida-parana-1",
+   "kind": "embed",
+   "title": "Avenida Paraná 1 em Loanda",
+   "subtitle": "Loanda",
+   "city": "Loanda",
+   "uf": "PR",
+   "lat": -22.9267745,
+   "lon": -53.1417664,
+   "source": "Portal da Cidade Loanda",
+   "source_url": "https://loanda.portaldacidade.com/cameras-ao-vivo/avenida-parana-1",
+   "play": {
+    "embed": "https://app.camerite.com/embed/815316/undefined/undefined/avenida-parana-auto-posto-piloto?autoplay=true&sound=true",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://app.camerite.com/embed/815316/undefined/undefined/avenida-parana-auto-posto-piloto?autoplay=true&sound=true"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:loanda:avenida-parana-2",
+   "kind": "embed",
+   "title": "Avenida Paraná 2 em Loanda",
+   "subtitle": "Loanda",
+   "city": "Loanda",
+   "uf": "PR",
+   "lat": -22.9267745,
+   "lon": -53.1417664,
+   "source": "Portal da Cidade Loanda",
+   "source_url": "https://loanda.portaldacidade.com/cameras-ao-vivo/avenida-parana-2",
+   "play": {
+    "embed": "https://app.camerite.com/embed/815314/undefined/undefined/avenida-parana-rua-prudente-de-moraes?autoplay=true&sound=true",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://app.camerite.com/embed/815314/undefined/undefined/avenida-parana-rua-prudente-de-moraes?autoplay=true&sound=true"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:loanda:avenida-parana-3",
+   "kind": "embed",
+   "title": "Avenida Paraná 3 em Loanda",
+   "subtitle": "Loanda",
+   "city": "Loanda",
+   "uf": "PR",
+   "lat": -22.9266751,
+   "lon": -53.1417659,
+   "source": "Portal da Cidade Loanda",
+   "source_url": "https://loanda.portaldacidade.com/cameras-ao-vivo/avenida-parana-3",
+   "play": {
+    "embed": "https://app.camerite.com/embed/815321/undefined/undefined/av-parana-1363?autoplay=true&sound=true",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://app.camerite.com/embed/815321/undefined/undefined/av-parana-1363?autoplay=true&sound=true"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:loanda:avenida-parana-4",
+   "kind": "embed",
+   "title": "Avenida Paraná 4 em Loanda",
+   "subtitle": "Loanda",
+   "city": "Loanda",
+   "uf": "PR",
+   "lat": -22.9266751,
+   "lon": -53.1417659,
+   "source": "Portal da Cidade Loanda",
+   "source_url": "https://loanda.portaldacidade.com/cameras-ao-vivo/avenida-parana-4",
+   "play": {
+    "embed": "https://app.camerite.com/embed/826594/undefined/undefined/avenida-parana-1390-rua-venceslau-bras?autoplay=true&sound=true",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://app.camerite.com/embed/826594/undefined/undefined/avenida-parana-1390-rua-venceslau-bras?autoplay=true&sound=true"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:paranavai:avenida-distrito-federal",
+   "kind": "hls",
+   "title": "Avenida Distrito Federal em Paranavaí",
+   "subtitle": "Paranavaí",
+   "city": "Paranavaí",
+   "uf": "PR",
+   "lat": -23.084465,
+   "lon": -52.4662165,
+   "source": "Portal da Cidade Paranavaí",
+   "source_url": "https://paranavai.portaldacidade.com/cameras-ao-vivo/avenida-distrito-federal",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/paranavairuagetuliovargas.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/aHR0cHM6Ly8rMQ==/paranavairuagetuliovargas.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/paranavairuagetuliovargas.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 24,
+    "checked_at": "2026-12-14T17:44:06+00:00"
+   }
+  },
+  {
+   "id": "pdc:paranavai:praca-portugal",
+   "kind": "hls",
+   "title": "Praça Portugal em Paranavaí",
+   "subtitle": "Paranavaí",
+   "city": "Paranavaí",
+   "uf": "PR",
+   "lat": -23.06965,
+   "lon": -52.44072,
+   "source": "Portal da Cidade Paranavaí",
+   "source_url": "https://paranavai.portaldacidade.com/cameras-ao-vivo/praca-portugal",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/paranavaipracaportugal.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/V2tjeGMyRXhjRmhQU0dST1lWUldlbGxxU210alJtdDVVbTA1YVUwd05IZFVSekZQWkcxS1ZFNVhiR3BhZWpBNStS/16:9/aHR0cHM6Ly8rMQ==/paranavaipracaportugal.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/paranavaipracaportugal.stream/playlist.m3u8"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:44:07+00:00"
+   }
+  },
+  {
+   "id": "pdc:santahelena:praca-central-supermercado-santa-helena",
+   "kind": "hls",
+   "title": "Praça Central - Supermercado Santa Helena em Santa Helena",
+   "subtitle": "Santa Helena",
+   "city": "Santa Helena",
+   "uf": "PR",
+   "lat": -24.89517,
+   "lon": -54.27688,
+   "source": "Portal da Cidade Santa Helena",
+   "source_url": "https://santahelena.portaldacidade.com/cameras-ao-vivo/praca-central-supermercado-santa-helena",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/santahelenasupermercado.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/Wkcxc2ExcFhPSGROYVRWellqSmtjRmt5Um05aU0wNHdURzFPZG1KVE5XbGpaejA5KzM=/16:9/V1ZWb1UwMUhUa2xVVkZwTlpWUm5PUT09K1I=/santahelenasupermercado.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/santahelenasupermercado.stream/playlist.m3u8"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": false,
+    "http": 502,
+    "reason": "variante m3u8 falhou",
+    "checked_at": "2026-12-14T17:44:07+00:00"
+   }
+  },
+  {
+   "id": "pdc:santahelena:praca-santos-dumont-gela-boca",
+   "kind": "hls",
+   "title": "Praça Santos Dumont - Gela Boca em Santa Helena",
+   "subtitle": "Santa Helena",
+   "city": "Santa Helena",
+   "uf": "PR",
+   "lat": -24.87717,
+   "lon": -54.36788,
+   "source": "Portal da Cidade Santa Helena",
+   "source_url": "https://santahelena.portaldacidade.com/cameras-ao-vivo/praca-santos-dumont-gela-boca",
+   "play": {
+    "hls": "https://video04.logicahost.com.br/portovelhomamore/santahelenasantosdumont.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portovelhomamore//false/false/V2tjeGMyRXhjRmhQU0dSUFVYcFdlbGxxU210alJtdDVVbTA1YVUwd05IZFVSekZQWkcxS1ZFNVhiR3BhZWpBNStS/16:9/WVVoU01HTklUVFpNZVRnOSsz/santahelenasantosdumont.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video04.logicahost.com.br/portovelhomamore/santahelenasantosdumont.stream/playlist.m3u8"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:43+00:00"
+   }
+  },
+  {
+   "id": "yt:UClRZWniZ39tsF-LHcevWY1Q",
+   "kind": "youtube_live",
+   "title": "Aeroporto Afonso Pena (CWB)",
+   "subtitle": "Curitiba — São José dos Pinhais",
+   "city": "São José dos Pinhais",
+   "uf": "PR",
+   "lat": -25.5285,
+   "lon": -49.1758,
+   "source": "canal YouTube (via camerasdomundo)",
+   "source_url": "https://camerasdomundo.com/aeroporto-internacional-afonso-pena/",
+   "play": {
+    "channel": "UClRZWniZ39tsF-LHcevWY1Q",
+    "fallback_video": "bLLOk8Z8-iA",
+    "embed": "https://www.youtube-nocookie.com/embed/Y9WLOuJoDMw?autoplay=1&mute=1&playsinline=1&rel=0"
+   },
+   "verify": {
+    "channel": "UClRZWniZ39tsF-LHcevWY1Q",
+    "video": "Y9WLOuJoDMw"
+   },
+   "status": {
+    "ok": true,
+    "video": "Y9WLOuJoDMw",
+    "youtube_title": "Aeroporto Internacional Afonso Pena ao Vivo- CWB/ SBCT- 14/12/26",
+    "checked_at": "2026-12-14T17:44:52+00:00"
+   }
+  },
+  {
+   "id": "pdc:umuarama:av-castelo-x-av-parigot-de-souza",
+   "kind": "hls",
+   "title": "Av. Castelo x Av. Parigot de Souza em Umuarama",
+   "subtitle": "Umuarama",
+   "city": "Umuarama",
+   "uf": "PR",
+   "lat": -23.7669834,
+   "lon": -53.3021624,
+   "source": "Portal da Cidade Umuarama",
+   "source_url": "https://umuarama.portaldacidade.com/cameras-ao-vivo/av-castelo-x-av-parigot-de-souza",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuarama-av.casteloxav.parigotdesouza.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/WVVoU01HTklUVFpNZVRnOSsz/umuarama-av.casteloxav.parigotdesouza.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuarama-av.casteloxav.parigotdesouza.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:43+00:00"
+   }
+  },
+  {
+   "id": "pdc:umuarama:av-parana-x-av-apucarana",
+   "kind": "hls",
+   "title": "Av. Paraná x Av. Apucarana em Umuarama",
+   "subtitle": "Umuarama",
+   "city": "Umuarama",
+   "uf": "PR",
+   "lat": -23.6165124,
+   "lon": -53.3808882,
+   "source": "Portal da Cidade Umuarama",
+   "source_url": "https://umuarama.portaldacidade.com/cameras-ao-vivo/av-parana-x-av-apucarana",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuarama-av.paranaxav.apucarana.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/WVVoU01HTklUVFpNZVRnOSsz/umuarama-av.paranaxav.apucarana.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuarama-av.paranaxav.apucarana.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:43+00:00"
+   }
+  },
+  {
+   "id": "pdc:umuarama:porto-camargo",
+   "kind": "embed",
+   "title": "Porto Camargo em Icaraíma",
+   "subtitle": "Umuarama",
+   "city": "Umuarama",
+   "uf": "PR",
+   "lat": -23.73812,
+   "lon": -53.33262,
+   "source": "Portal da Cidade Umuarama",
+   "source_url": "https://umuarama.portaldacidade.com/cameras-ao-vivo/porto-camargo",
+   "play": {
+    "embed": "https://agroclima.net:4443/pcamargo1.html",
+    "mode": "embed"
+   },
+   "verify": {
+    "unsupported": "https://agroclima.net:4443/pcamargo1.html"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": false,
+    "reason": "player de terceiro (API privada)",
+    "checked_at": "2026-12-14T17:44:43+00:00"
+   }
+  },
+  {
+   "id": "pdc:umuarama:porto-figueira",
+   "kind": "hls",
+   "title": "Porto Figueira em Alto Paraíso",
+   "subtitle": "Umuarama",
+   "city": "Umuarama",
+   "uf": "PR",
+   "lat": -23.75612,
+   "lon": -53.36762,
+   "source": "Portal da Cidade Umuarama",
+   "source_url": "https://umuarama.portaldacidade.com/cameras-ao-vivo/porto-figueira",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuaramaportofigueira.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/Wkcxc2ExcFhPSGROYVRWellqSmtjRmt5Um05aU0wNHdURzFPZG1KVE5XbGpaejA5KzM=/16:9/YUhSMGNITTZMeTg9K1o=/umuaramaportofigueira.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuaramaportofigueira.stream/playlist.m3u8"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:43+00:00"
+   }
+  },
+  {
+   "id": "pdc:umuarama:praca-miguel-rossafa",
+   "kind": "hls",
+   "title": "Praça Miguel Rossafa em Umuarama",
+   "subtitle": "Umuarama",
+   "city": "Umuarama",
+   "uf": "PR",
+   "lat": -23.7583293,
+   "lon": -53.2968467,
+   "source": "Portal da Cidade Umuarama",
+   "source_url": "https://umuarama.portaldacidade.com/cameras-ao-vivo/praca-miguel-rossafa",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuarama-pracamiguelrossafa.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/aHR0cHM6Ly8rMQ==/umuarama-pracamiguelrossafa.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuarama-pracamiguelrossafa.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 6,
+    "checked_at": "2026-12-14T17:44:43+00:00"
+   }
+  },
+  {
+   "id": "pdc:umuarama:praca-santos-dumont",
+   "kind": "hls",
+   "title": "Praça Santos Dumont em Umuarama",
+   "subtitle": "Umuarama",
+   "city": "Umuarama",
+   "uf": "PR",
+   "lat": -23.7621106,
+   "lon": -53.3116246,
+   "source": "Portal da Cidade Umuarama",
+   "source_url": "https://umuarama.portaldacidade.com/cameras-ao-vivo/praca-santos-dumont",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuarama-pracasantosdumont.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/ZG1sa1pXOHdNaTVzYjJkcFkyRm9iM04wTG1OdmJTNWljZz09K1o=/16:9/aHR0cHM6Ly8rMQ==/umuarama-pracasantosdumont.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/umuarama-pracasantosdumont.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:44:43+00:00"
+   }
+  },
+  {
+   "id": "pdc:uniaodavitoria:morro-da-cruz",
+   "kind": "hls",
+   "title": "Morro da Cruz em Porto União",
+   "subtitle": "União da Vitória",
+   "city": "União da Vitória",
+   "uf": "PR",
+   "lat": -26.2406,
+   "lon": -51.03798,
+   "source": "Portal da Cidade União da Vitória",
+   "source_url": "https://uniaodavitoria.portaldacidade.com/cameras-ao-vivo/morro-da-cruz",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/uniaodavitoriamorrodacruz.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/YUhSMGNITTZMeTg9K1o=/uniaodavitoriamorrodacruz.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/uniaodavitoriamorrodacruz.stream/playlist.m3u8"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 1,
+    "playlist_age_s": -1,
+    "checked_at": "2026-12-14T17:44:43+00:00"
+   }
+  },
+  {
+   "id": "pdc:uniaodavitoria:ponte-jose-richa",
+   "kind": "hls",
+   "title": "Ponte José Richa em União da Vitória",
+   "subtitle": "União da Vitória",
+   "city": "União da Vitória",
+   "uf": "PR",
+   "lat": -26.2272154,
+   "lon": -51.0782038,
+   "source": "Portal da Cidade União da Vitória",
+   "source_url": "https://uniaodavitoria.portaldacidade.com/cameras-ao-vivo/ponte-jose-richa",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/uniaodavitoriapontejosericha.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/ZG1sa1pXOHdNaTVzYjJkcFkyRm9iM04wTG1OdmJTNWljZz09K1o=/16:9/aHR0cHM6Ly8rMQ==/uniaodavitoriapontejosericha.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/uniaodavitoriapontejosericha.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",
+   "kind": "hls",
+   "title": "Praça do Chafariz/Estação em Porto União",
+   "subtitle": "União da Vitória",
+   "city": "União da Vitória",
+   "uf": "PR",
+   "lat": -26.2046,
+   "lon": -51.08698,
+   "source": "Portal da Cidade União da Vitória",
+   "source_url": "https://uniaodavitoria.portaldacidade.com/cameras-ao-vivo/praca-do-chafarizestacao",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/uniaodavitoriapracadochafariz.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/YUhSMGNITTZMeTg9K1o=/uniaodavitoriapracadochafariz.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/uniaodavitoriapracadochafariz.stream/playlist.m3u8"
+   },
+   "geo_precision": "cidade/aprox",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_4_av_cruzamento",
+   "kind": "hls",
+   "title": "4 Avenida  - Cruzamento Rua 2550",
+   "subtitle": "Câmera instalada pra mostrar o Cruzamento da 4ª  Avenida com a Rua 2550",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "HomeCell Assist. Técnica Celulares",
+   "catalog_status": "ONLINE",
+   "lat": -27.000257,
+   "lon": -48.636898,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_4_av_cruzamento",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_4_av_cruzamento/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_4_av_cruzamento",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_4_av_cruzamento.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_4_av_cruzamento/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-14T17:42:29+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_4_av_inicio",
+   "kind": "hls",
+   "title": "4 Avenida - Inicio",
+   "subtitle": "Câmera instalada pra mostrar a 4ª Avenida em BC",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "HomeCell Assist. Técnica Celulares",
+   "catalog_status": "ONLINE",
+   "lat": -27.000127003661458,
+   "lon": -48.636852636965166,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_4_av_inicio",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_4_av_inicio/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_4_av_inicio",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_4_av_inicio.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_4_av_inicio/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:42:30+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_5av_vilareal",
+   "kind": "hls",
+   "title": "5 AVENIDA - VILA REAL",
+   "subtitle": "5ª Avenida, 969 - Municípios, Balneário Camboriú - SC",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Unifique Internet Fibra Óptica",
+   "catalog_status": "ONLINE",
+   "lat": -27.0051753,
+   "lon": -48.63321199,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_5av_vilareal",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_5av_vilareal/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_5av_vilareal",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/5av.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_5av_vilareal/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:30+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_ponto73_calzone",
+   "kind": "hls",
+   "title": "AV. ATLÂNTICA - PRAÇA TAMANDARÉ",
+   "subtitle": "Av. Atlântica, 73 - Centro, Balneário Camboriú - SC, 88330-003",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Ponto de milho 73",
+   "catalog_status": "ONLINE",
+   "lat": -26.987282,
+   "lon": -48.631845,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_ponto73_calzone",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_ponto73_calzone/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_ponto73_calzone",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/ponto73calzone.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_ponto73_calzone/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:42:31+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_av_atlantica_87",
+   "kind": "hls",
+   "title": "AVENIDA ATLÂNTICA - RUA 1800",
+   "subtitle": "",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Ponto de Milho 87",
+   "catalog_status": "ONLINE",
+   "lat": -26.989556,
+   "lon": -48.62964,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_av_atlantica_87",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_atlantica_87/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_av_atlantica_87",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/avatlantica87.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_atlantica_87/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:31+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_av_atlantica",
+   "kind": "hls",
+   "title": "AVENIDA ATLÂNTICA - RUA 3700",
+   "subtitle": "Sea's Tower, Av. Atlântica, 3950 - Centro, Balneário Camboriú - SC",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Unifique Internet Fibra Óptica",
+   "catalog_status": "ONLINE",
+   "lat": -27.00111257,
+   "lon": -48.62069223,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_av_atlantica",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_atlantica/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_av_atlantica",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/avatlantica.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_atlantica/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:42:32+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_av_pref_meirinho",
+   "kind": "hls",
+   "title": "AVENIDA PREFEITO MEIRINHO - MUNICIPIOS",
+   "subtitle": "R. Biguaçu, 953 - Municípios, Balneário Camboriú - SC",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Big Lanches",
+   "catalog_status": "ONLINE",
+   "lat": -27.00744355,
+   "lon": -48.64285567,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_av_pref_meirinho",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_pref_meirinho/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_av_pref_meirinho",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/prefmeirinho.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_pref_meirinho/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 6,
+    "checked_at": "2026-12-14T17:42:34+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_av_estados_1",
+   "kind": "hls",
+   "title": "Avenida Dos Estados - Sentido Sul",
+   "subtitle": "Câmera Mostra a Movimentação da Avenida Dos Estados",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Cacau Show Chocolate",
+   "catalog_status": "ONLINE",
+   "lat": -26.982224525112926,
+   "lon": -48.63969330447061,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_av_estados_1",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_estados_1/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_av_estados_1",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_av_estados_1.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_estados_1/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-14T17:42:32+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_av_atlantica_milho",
+   "kind": "hls",
+   "title": "Aventida Atlântica - Ponto de Milho",
+   "subtitle": "Câmera Mostra A movimentação da Avenida Atlântica perto da Praça Tamandaré",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Ponto de milho 73",
+   "catalog_status": "ONLINE",
+   "lat": -26.987293872334927,
+   "lon": -48.63186471551478,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_av_atlantica_milho",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_atlantica_milho/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_av_atlantica_milho",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_av_atlantica_milho.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_atlantica_milho/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:34+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_av_estados_2",
+   "kind": "hls",
+   "title": "BC - AV. DOS ESTADOS - SENTIDO NORTE",
+   "subtitle": "Câmera Mostra a Movimentação da Avenida Dos Estados",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Cacau Show Chocolate",
+   "catalog_status": "ONLINE",
+   "lat": -26.982224525112926,
+   "lon": -48.63969330447061,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_av_estados_2",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_estados_2/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_av_estados_2",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_av_estados_2.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_av_estados_2/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:35+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_fogos_especial",
+   "kind": "hls",
+   "title": "BC - PRAIA CENTRAL - BARRA NORTE",
+   "subtitle": "Vista da Linda Praia Central de BC, com a Roda Gigante em Destaque",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Unifique Internet Fibra Óptica",
+   "catalog_status": "ONLINE",
+   "lat": -26.969789660205326,
+   "lon": -48.63207215910396,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_fogos_especial",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_fogos_especial/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_fogos_especial",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_praia_central.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_fogos_especial/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:42:35+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_biglanches",
+   "kind": "hls",
+   "title": "BIG LANCHES - INTERNO",
+   "subtitle": "Esquina com - Rua Biguaçu, 5ª Avenida, 384 - Municípios, Balneário Camboriú - SC",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Comércio",
+   "partner": "Big Lanches",
+   "catalog_status": "ONLINE",
+   "lat": -27.00472615,
+   "lon": -48.63885974,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_biglanches",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_biglanches/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_biglanches",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/biglanches.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_biglanches/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:42:41+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_br101_norte",
+   "kind": "hls",
+   "title": "Br 101 - Sentido Norte",
+   "subtitle": "Vista da Saída 134 da BR 101 para Avenida dos Estados",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Maluvan Home Shop",
+   "catalog_status": "ONLINE",
+   "lat": -26.999462848928246,
+   "lon": -48.642975127188144,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_br101_norte",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_br101_norte/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_br101_norte",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_br101_norte.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_br101_norte/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:41+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_barco_pirata",
+   "kind": "hls",
+   "title": "EMBARQUE BARCO PIRATA",
+   "subtitle": "O Parque Unipraias é um complexo turístico que interliga 3 estações através de 43 modernos bondinhos aéreos com capacidade para até 6 pessoas. É o único parque que liga 2 praias! O seu passeio pode iniciar na estação Barra Sul ou na estação Laranjeiras.",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Parque Unipraias",
+   "catalog_status": "ONLINE",
+   "lat": -27.00482083,
+   "lon": -48.60328801,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_barco_pirata",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_barco_pirata/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_barco_pirata",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/barcopirata.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_barco_pirata/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:02+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_garagem68",
+   "kind": "hls",
+   "title": "GARAGEM 68 HAMBURGUERIA - INTERNO",
+   "subtitle": "Rua Indonésia,101",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Comércio",
+   "partner": "Garagem 68 Hamburgueria",
+   "catalog_status": "ONLINE",
+   "lat": -26.984425,
+   "lon": -48.641967,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_garagem68",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_garagem68/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_garagem68",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/garagem68.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_garagem68/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:43:02+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_orla_ponto_milho",
+   "kind": "hls",
+   "title": "ORLA DA PRAIA CENTRAL",
+   "subtitle": "Av. Atlântica, 73 - Centro, Balneário Camboriú - SC",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Ponto de milho 73",
+   "catalog_status": "ONLINE",
+   "lat": -26.98728479,
+   "lon": -48.63187339,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_orla_ponto_milho",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_ponto_milho/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_orla_ponto_milho",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_orla_ponto_milho.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_ponto_milho/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:43:16+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_orla_barrasul",
+   "kind": "hls",
+   "title": "ORLA PRAIA CENTRAL - BARRA SUL",
+   "subtitle": "O Parque Unipraias é um complexo turístico que interliga 3 estações através de 43 modernos bondinhos aéreos com capacidade para até 6 pessoas. É o único parque que liga 2 praias! O seu passeio pode iniciar na estação Barra Sul ou na estação Laranjeiras.",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Parque Unipraias",
+   "catalog_status": "ONLINE",
+   "lat": -27.00483995,
+   "lon": -48.60333093,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_orla_barrasul",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_barrasul/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_orla_barrasul",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/orlabarrasul.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_barrasul/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:17+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_orla_milho87",
+   "kind": "hls",
+   "title": "ORLA PRAIA CENTRAL - PONTO DE MILHO 87",
+   "subtitle": "",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Ponto de Milho 87",
+   "catalog_status": "ONLINE",
+   "lat": -26.989554,
+   "lon": -48.629614,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_orla_milho87",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_milho87/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_orla_milho87",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/orla_milho87.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_milho87/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:43:17+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_orla_sul_milho87",
+   "kind": "hls",
+   "title": "ORLA PRAIA CENTRAL - SENTIDO SUL - PONTO MILHO 87",
+   "subtitle": "",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Ponto de Milho 87",
+   "catalog_status": "ONLINE",
+   "lat": -26.98959,
+   "lon": -48.629608,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_orla_sul_milho87",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_sul_milho87/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_orla_sul_milho87",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/orla_sul_milho87.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_sul_milho87/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:43:17+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_cristo_luz",
+   "kind": "hls",
+   "title": "PANORÂMICA CRISTO LUZ",
+   "subtitle": "R. Israel, 220 - Nações, Balneário Camboriú - SC, 88338-270",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Farmacia Petrus",
+   "catalog_status": "ONLINE",
+   "lat": -26.982398,
+   "lon": -48.642413,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_cristo_luz",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_cristo_luz/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_cristo_luz",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/cristoluz.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_cristo_luz/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:19+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_parquinho_barrasul",
+   "kind": "hls",
+   "title": "PARQUINHO BARRA SUL",
+   "subtitle": "O Parque Unipraias é um complexo turístico que interliga 3 estações através de 43 modernos bondinhos aéreos com capacidade para até 6 pessoas. É o único parque que liga 2 praias! O seu passeio pode iniciar na estação Barra Sul ou na estação Laranjeiras.",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Praças",
+   "partner": "Parque Unipraias",
+   "catalog_status": "ONLINE",
+   "lat": -27.00479216,
+   "lon": -48.60328801,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_parquinho_barrasul",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_parquinho_barrasul/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_parquinho_barrasul",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/parquinhobarrasul.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_parquinho_barrasul/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-14T17:43:19+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_passarela_barra",
+   "kind": "hls",
+   "title": "PASSARELA DA BARRA",
+   "subtitle": "O Parque Unipraias é um complexo turístico que interliga 3 estações através de 43 modernos bondinhos aéreos com capacidade para até 6 pessoas. É o único parque que liga 2 praias! O seu passeio pode iniciar na estação Barra Sul ou na estação Laranjeiras.",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Parque Unipraias",
+   "catalog_status": "ONLINE",
+   "lat": -27.00482083,
+   "lon": -48.60341676,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_passarela_barra",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_passarela_barra/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_passarela_barra",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/passarelabarra.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_passarela_barra/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:21+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_praia_brva_terracos",
+   "kind": "hls",
+   "title": "PRAIA DO COCO - PRAIA BRAVA PANORÂMICA",
+   "subtitle": "Vista previlegiada da Praia do Coco e Praia Brava",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Unifique Internet Fibra Óptica",
+   "catalog_status": "ONLINE",
+   "lat": -26.96976097,
+   "lon": -48.63216872,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_praia_brva_terracos",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_praia_brva_terracos/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_praia_brva_terracos",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_praia_brava_terracos.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_praia_brva_terracos/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:43:29+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_praia_estaleiro",
+   "kind": "hls",
+   "title": "PRAIA DO ESTALEIRO",
+   "subtitle": "R. Ver. Domingos Fonseca - Região das Praias, Balneário Camboriú - SC, 88334-080",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Brisa do Mar Restaurante e Petiscaria",
+   "catalog_status": "ONLINE",
+   "lat": -27.033027,
+   "lon": -48.582052,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_praia_estaleiro",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_praia_estaleiro/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_praia_estaleiro",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/praiaestaleiro.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_praia_estaleiro/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:43:29+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_praca_tamandare",
+   "kind": "hls",
+   "title": "PRAÇA ALMIRANTE TAMANDARÉ",
+   "subtitle": "O melhor Ponto de Milho da Praia Central de BC",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Ponto de milho 73",
+   "catalog_status": "ONLINE",
+   "lat": -26.98728398,
+   "lon": -48.6318658,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_praca_tamandare",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_praca_tamandare/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_praca_tamandare",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_praca_tamandare.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_praca_tamandare/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:37+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_rio_camboriu",
+   "kind": "hls",
+   "title": "Rio Camboriú - Ponte Barranco",
+   "subtitle": "é uma marina privada localizada às margens do Rio Camboriú, em Balneário Camboriú",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Rios",
+   "partner": "Vila Maria Marina Club",
+   "catalog_status": "ONLINE",
+   "lat": -27.012941351151763,
+   "lon": -48.629564408823185,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_rio_camboriu",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_rio_camboriu/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_rio_camboriu",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_rio_camboriu.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_rio_camboriu/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:37+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_roda_fg",
+   "kind": "hls",
+   "title": "Roda FG - Frontal",
+   "subtitle": "",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Eventos",
+   "partner": "Roda FG - Balneário Camboriú",
+   "catalog_status": "ONLINE",
+   "lat": -26.972553,
+   "lon": -48.634179,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_roda_fg",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_roda_fg/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_roda_fg",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/rodafg_frontal.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_roda_fg/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:43:38+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_orla_roda_fg",
+   "kind": "hls",
+   "title": "Roda FG - Panorâmica",
+   "subtitle": "",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Roda FG - Balneário Camboriú",
+   "catalog_status": "ONLINE",
+   "lat": -26.971468,
+   "lon": -48.631566,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_orla_roda_fg",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_roda_fg/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_orla_roda_fg",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/orla_rodafg.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_orla_roda_fg/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:43:44+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_tour_roda_fg",
+   "kind": "hls",
+   "title": "Roda FG - Tour Cam",
+   "subtitle": "",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Eventos",
+   "partner": "Roda FG - Balneário Camboriú",
+   "catalog_status": "ONLINE",
+   "lat": -26.971448,
+   "lon": -48.631588,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_tour_roda_fg",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_tour_roda_fg/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_tour_roda_fg",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/tour_rodafg.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_tour_roda_fg/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:43:46+00:00"
+   }
+  },
+  {
+   "id": "dctv:bc_tunel_3700",
+   "kind": "hls",
+   "title": "TÚNEL 3700 - VIA GASTRÔNOMICA",
+   "subtitle": "Um espaço gastronômico pensado para receber você com conforto e charme. Perfeito para um jantar especial, um encontro com amigos ou momentos em família. Desfrute de música ao vivo, uma encantadora casa na árvore para recreação e ambientes cobertos e ao ar livre, ideais para aniversários e eventos especiais.",
+   "city": "Balneário Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Marina Garden",
+   "catalog_status": "ONLINE",
+   "lat": -27.0063501,
+   "lon": -48.62259292,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/bc_tunel_3700",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_tunel_3700/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/bc_tunel_3700",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/bc_tunel_3700.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/bc_tunel_3700/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:44:03+00:00"
+   }
+  },
+  {
+   "id": "dctv:blumenau_indaia",
+   "kind": "hls",
+   "title": "PANORÂMICA BLUMENAU - BAIRRO VELHA",
+   "subtitle": "Somos os maiores especialistas em eventos do Estado de Santa Catarina.",
+   "city": "Blumenau",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Indaia Eventos",
+   "catalog_status": "ONLINE",
+   "lat": -26.91782284,
+   "lon": -49.0896065,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/blumenau_indaia",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/blumenau_indaia/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/blumenau_indaia",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/blumenauindaia.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/blumenau_indaia/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:17+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_av_sc_municipios",
+   "kind": "hls",
+   "title": "CAMBORIU - AV. SANTA CATARINA - CENTRAL DE LUTO",
+   "subtitle": "Av. Santa Catarina, 257 - Centro, Camboriú - SC",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Point Film",
+   "catalog_status": "ONLINE",
+   "lat": -27.015676074738952,
+   "lon": -48.65304101349376,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_av_sc_municipios",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_av_sc_municipios/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_av_sc_municipios",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_av_sc_municipios.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_av_sc_municipios/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:42+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_av_sc_centro",
+   "kind": "hls",
+   "title": "CAMBORIU - AV. SANTA CATARINA - CENTRO",
+   "subtitle": "Av. Santa Catarina, 257 - Centro, Camboriú - SC",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Point Film",
+   "catalog_status": "ONLINE",
+   "lat": -27.015762,
+   "lon": -48.652881,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_av_sc_centro",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_av_sc_centro/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_av_sc_centro",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_av_sc_centro.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_av_sc_centro/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:42+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_praca_cedros_estacionamento",
+   "kind": "hls",
+   "title": "CAMBORIU - PRAÇA DOS CEDROS - ESTACIONAMENTO",
+   "subtitle": "R. Daniel Silvério - Cedros, Camboriú - SC",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Max.com Private Label Fitness",
+   "catalog_status": "ONLINE",
+   "lat": -27.043481997607532,
+   "lon": -48.65077927139884,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_praca_cedros_estacionamento",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_praca_cedros_estacionamento/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_praca_cedros_estacionamento",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_praca_cedros_estacionamento.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_praca_cedros_estacionamento/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:42:42+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_praca_cedros_praca",
+   "kind": "hls",
+   "title": "CAMBORIU - PRAÇA DOS CEDROS - PARQUE",
+   "subtitle": "R. Daniel Silvério - Cedros, Camboriú - SC",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Max.com Private Label Fitness",
+   "catalog_status": "ONLINE",
+   "lat": -27.04347960866663,
+   "lon": -48.6507926824431,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_praca_cedros_praca",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_praca_cedros_praca/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_praca_cedros_praca",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_praca_cedros_praca.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_praca_cedros_praca/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:42:47+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_alto_macacos_quiosque",
+   "kind": "hls",
+   "title": "CAMBORIU - RESERVA NATURAL ALTO DOS MACACOS - QUIOSQUE",
+   "subtitle": "Rua Angela Maria Santos Porto Macacos - Vila Conceição, Camboriú - SC",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Natureza",
+   "partner": "Reserva Natural Alto dos Macacos",
+   "catalog_status": "ONLINE",
+   "lat": -27.1220007914063,
+   "lon": -48.70034232698755,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_alto_macacos_quiosque",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_alto_macacos_quiosque/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_alto_macacos_quiosque",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_alto_macacos_quiosque.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_alto_macacos_quiosque/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:53+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_alto_macacos_riacho",
+   "kind": "hls",
+   "title": "CAMBORIU - RESERVA NATURAL ALTO DOS MACACOS - RIACHO",
+   "subtitle": "Rua Angela Maria Santos Porto Macacos - Vila Conceição, Camboriú - SC",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Natureza",
+   "partner": "Reserva Natural Alto dos Macacos",
+   "catalog_status": "ONLINE",
+   "lat": -27.118887751391863,
+   "lon": -48.69903340906788,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_alto_macacos_riacho",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_alto_macacos_riacho/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_alto_macacos_riacho",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_alto_macacos_riacho.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_alto_macacos_riacho/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:54+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_rotula_av_sc",
+   "kind": "hls",
+   "title": "CAMBORIU - ROTULA AV. SANTA CATARINA",
+   "subtitle": "Loja Completa para sua Obra 🏗🔨",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Sermar materiais de Construção",
+   "catalog_status": "ONLINE",
+   "lat": -27.001140936437704,
+   "lon": -48.646801698152146,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_rotula_av_sc",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_rotula_av_sc/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_rotula_av_sc",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_rotula_av_sc.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_rotula_av_sc/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:42:54+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_benjamin_barranco",
+   "kind": "hls",
+   "title": "CAMBORIU - RUA BENJAMIN VIEIRA - BARRANCO",
+   "subtitle": "Chaveiro 24h - Chave Mestra. Atendimento rápido e confiável em Balneário e Camboriú. Estamos disponíveis 24 horas via WhatsApp",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Chave Chave Mestra",
+   "catalog_status": "ONLINE",
+   "lat": -27.02405395832244,
+   "lon": -48.648019686506224,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_benjamin_barranco",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_benjamin_barranco/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_benjamin_barranco",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_benjamin_barranco.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_benjamin_barranco/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:54+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_benjamin_centro",
+   "kind": "hls",
+   "title": "CAMBORIU - RUA BENJAMIN VIEIRA - CENTRO",
+   "subtitle": "Somos uma empresa de chaves 24 horas em Camboriú, pronta para atender suas necessidades a qualquer momento via WhatsApp.",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Chave Chave Mestra",
+   "catalog_status": "ONLINE",
+   "lat": -27.024015728647782,
+   "lon": -48.647966042329195,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_benjamin_centro",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_benjamin_centro/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_benjamin_centro",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_benjamin_centro.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_benjamin_centro/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:54+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_capri_centro",
+   "kind": "hls",
+   "title": "PANORÂMICA CAMBORIU - BAIRRO AREIAS",
+   "subtitle": "",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Mirantes",
+   "partner": "Unifique Internet Fibra Óptica",
+   "catalog_status": "ONLINE",
+   "lat": -27.039242,
+   "lon": -48.661333,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_capri_centro",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_capri_centro/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_capri_centro",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/marcapricentro.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_capri_centro/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:18+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_capri_santa_regina",
+   "kind": "hls",
+   "title": "PANORÂMICA CAMBORIÚ - BAIRRO SANTA REGINA",
+   "subtitle": "",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Mirantes",
+   "partner": "Unifique Internet Fibra Óptica",
+   "catalog_status": "ONLINE",
+   "lat": -27.039227,
+   "lon": -48.661296,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_capri_santa_regina",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_capri_santa_regina/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_capri_santa_regina",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/marcapriregina.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_capri_santa_regina/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:18+00:00"
+   }
+  },
+  {
+   "id": "dctv:camboriu_rio_do_meio",
+   "kind": "hls",
+   "title": "Rio do Meio - Kayoa Eventos",
+   "subtitle": "Com ambientes versáteis, a Kayoa adapta se a diferentes formatos, desde celebrações até encontros corporativos. Seu próximo evento encontra o lugar ideal aqui.",
+   "city": "Camboriú",
+   "uf": "SC",
+   "category": "Natureza",
+   "partner": "Kayoa Eventos",
+   "catalog_status": "ONLINE",
+   "lat": -27.01352892965815,
+   "lon": -48.7056299,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/camboriu_rio_do_meio",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_rio_do_meio/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/camboriu_rio_do_meio",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/camboriu_rio-do-meio.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/camboriu_rio_do_meio/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:43:38+00:00"
+   }
+  },
+  {
+   "id": "pdc:canoinhas:hotel-petry",
+   "kind": "hls",
+   "title": "Hotel Petry em Canoinhas",
+   "subtitle": "Canoinhas",
+   "city": "Canoinhas",
+   "uf": "SC",
+   "lat": -26.1819822,
+   "lon": -50.3872454,
+   "source": "Portal da Cidade Canoinhas",
+   "source_url": "https://canoinhas.portaldacidade.com/cameras-ao-vivo/hotel-petry",
+   "play": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/canoinhashotelpetry.stream/playlist.m3u8",
+    "embed": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/dmlkZW8wMi5sb2dpY2Fob3N0LmNvbS5icisx/16:9/aHR0cHM6Ly8rMQ==/canoinhashotelpetry.stream/",
+    "mode": "embed"
+   },
+   "verify": {
+    "hls": "https://video02.logicahost.com.br/portaldacidade/canoinhashotelpetry.stream/playlist.m3u8"
+   },
+   "geo_precision": "nominatim/poi",
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 1,
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-14T17:44:03+00:00"
+   }
+  },
+  {
+   "id": "dctv:chapeco_centro",
+   "kind": "hls",
+   "title": "PANORÂMICA CENTRO CHAPECÓ",
+   "subtitle": "",
+   "city": "Chapecó",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Portal Chapeco",
+   "catalog_status": "ONLINE",
+   "lat": -27.083591,
+   "lon": -52.617967,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/chapeco_centro",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/chapeco_centro/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/chapeco_centro",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/chapecocentro.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/chapeco_centro/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 6,
+    "checked_at": "2026-12-14T17:43:18+00:00"
+   }
+  },
+  {
+   "id": "dctv:cp_dica",
+   "kind": "hls",
+   "title": "BR 116 - CORREIA PINTO",
+   "subtitle": "Rua Brasil, 1091 - São João - Correia Pinto - SC",
+   "city": "Correia Pinto",
+   "uf": "SC",
+   "category": "Rodovias",
+   "partner": "Unifique Internet Fibra Óptica",
+   "catalog_status": "ONLINE",
+   "lat": -27.58350234,
+   "lon": -50.36769068,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/cp_dica",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_dica/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/cp_dica",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/cpdica.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_dica/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:41+00:00"
+   }
+  },
+  {
+   "id": "dctv:cp_maico",
+   "kind": "hls",
+   "title": "PANORÂMICA CORREIA PINTO - BAR DO MAICO",
+   "subtitle": "R. Caetano Ferreira, 106, Correia Pinto - SC",
+   "city": "Correia Pinto",
+   "uf": "SC",
+   "category": "Rodovias",
+   "partner": "Unifique Internet Fibra Óptica",
+   "catalog_status": "ONLINE",
+   "lat": -27.58070507,
+   "lon": -50.36752589,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/cp_maico",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_maico/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/cp_maico",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/cpmaico.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_maico/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:19+00:00"
+   }
+  },
+  {
+   "id": "dctv:cp_rotula",
+   "kind": "hls",
+   "title": "ROTULA ACESSO CORREIA PINTO",
+   "subtitle": "R. Brasil, 481, Correia Pinto - SC",
+   "city": "Correia Pinto",
+   "uf": "SC",
+   "category": "Rodovias",
+   "partner": "I & J Vidraçaria",
+   "catalog_status": "ONLINE",
+   "lat": -27.58115775,
+   "lon": -50.36873632,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/cp_rotula",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_rotula/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/cp_rotula",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/cprotulaa.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_rotula/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:43:46+00:00"
+   }
+  },
+  {
+   "id": "dctv:cp_wcelular",
+   "kind": "hls",
+   "title": "RUA JUVENAL ALVES DA SILVA - CENTRO",
+   "subtitle": "R. Juvenal Alves da Silva, 189 - Centro, Correia Pinto - SC",
+   "city": "Correia Pinto",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "WSom Celulares",
+   "catalog_status": "ONLINE",
+   "lat": -27.58759052,
+   "lon": -50.36154055,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/cp_wcelular",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_wcelular/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/cp_wcelular",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/cpwcelular.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_wcelular/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:43:51+00:00"
+   }
+  },
+  {
+   "id": "dctv:cp_leyse",
+   "kind": "hls",
+   "title": "VISTA MORRO DA CRUZ - CORREIA PINTO",
+   "subtitle": "Estética | Massoterapia\n👙 Pioneira em Massagem Bronzeadora\n✨Transformando beleza em autoestima\n⬇️Descubra o poder da transformação",
+   "city": "Correia Pinto",
+   "uf": "SC",
+   "category": "Mirantes",
+   "partner": "Atelie Leyse Moreira",
+   "catalog_status": "ONLINE",
+   "lat": -27.58627735,
+   "lon": -50.3674897,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/cp_leyse",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_leyse/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/cp_leyse",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/cpleyse.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/cp_leyse/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:44:03+00:00"
+   }
+  },
+  {
+   "id": "dctv:floripa_canto_lagoa",
+   "kind": "hls",
+   "title": "CANTO DA LAGOA DA CONCEIÇÃO",
+   "subtitle": "Salão de Eventos, Festas & Casamentos",
+   "city": "Florianopolis",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Indaia Eventos",
+   "catalog_status": "ONLINE",
+   "lat": -27.61558716,
+   "lon": -48.48420809,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/floripa_canto_lagoa",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/floripa_canto_lagoa/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/floripa_canto_lagoa",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/floripacanto.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/floripa_canto_lagoa/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:42:55+00:00"
+   }
+  },
+  {
+   "id": "dctv:floripa_mirante_lagoa",
+   "kind": "hls",
+   "title": "MIRANTE DA LAGOA DA CONCEIÇÃO",
+   "subtitle": "Salão de Eventos, Festas & Casamentos",
+   "city": "Florianopolis",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Indaia Eventos",
+   "catalog_status": "ONLINE",
+   "lat": -27.601021973717202,
+   "lon": -48.48181545767082,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/floripa_mirante_lagoa",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/floripa_mirante_lagoa/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/floripa_mirante_lagoa",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/floripa_mirante_lagoa.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/floripa_mirante_lagoa/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:16+00:00"
+   }
+  },
+  {
+   "id": "dctv:gaspar_sc412",
+   "kind": "hls",
+   "title": "SC 412 - GASPAR",
+   "subtitle": "Há 26 anos, a Padaria e Confeitaria Qui Delícia faz parte da história de famílias, encontros e momentos especiais, levando sabor, tradição e qualidade para a mesa de milhares de clientes.",
+   "city": "Gaspar",
+   "uf": "SC",
+   "category": "Rodovias",
+   "partner": "Padaria Qui Delicia",
+   "catalog_status": "ONLINE",
+   "lat": -26.89487685,
+   "lon": -49.00081751,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/gaspar_sc412",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/gaspar_sc412/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/gaspar_sc412",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/gasparsc412.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/gaspar_sc412/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:57+00:00"
+   }
+  },
+  {
+   "id": "dctv:gcr_praia_calheiros",
+   "kind": "hls",
+   "title": "PRAIA DE CALHEIROS",
+   "subtitle": "Av. Ganchos, 19 - Ganchos do Meio, Governador Celso Ramos - SC",
+   "city": "Governador Celso Ramos",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Bela Vista Restaurante",
+   "catalog_status": "ONLINE",
+   "lat": -27.31453265,
+   "lon": -48.55827988,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/gcr_praia_calheiros",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/gcr_praia_calheiros/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/gcr_praia_calheiros",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/praiacalheiros.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/gcr_praia_calheiros/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:22+00:00"
+   }
+  },
+  {
+   "id": "dctv:ilhota_igreja_pio",
+   "kind": "hls",
+   "title": "IGREJA PAROQUIA SÃO PIO",
+   "subtitle": "Somos um salão de beleza e estética com atuação há mais de 20 anos no mercado, agende seu horário e tenha uma experiência incrível conosco!",
+   "city": "Ilhota",
+   "uf": "SC",
+   "category": "Igrejas",
+   "partner": "Aida Saúde e Beleza",
+   "catalog_status": "ONLINE",
+   "lat": -26.90077777,
+   "lon": -48.82857323,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/ilhota_igreja_pio",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/ilhota_igreja_pio/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/ilhota_igreja_pio",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/ilhota_igreja_pio.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/ilhota_igreja_pio/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-14T17:43:07+00:00"
+   }
+  },
+  {
+   "id": "dctv:ilhota_rio_itajai_acu_2",
+   "kind": "hls",
+   "title": "ILHOTA - RIO ITAJAI AÇU - PONTE",
+   "subtitle": "Somos um salão de beleza e estética com atuação há mais de 20 anos no mercado, agende seu horário e tenha uma experiência incrível conosco!",
+   "city": "Ilhota",
+   "uf": "SC",
+   "category": "Rios",
+   "partner": "Aida Saúde e Beleza",
+   "catalog_status": "ONLINE",
+   "lat": -26.900701222682457,
+   "lon": -48.82865905767081,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/ilhota_rio_itajai_acu_2",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/ilhota_rio_itajai_acu_2/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/ilhota_rio_itajai_acu_2",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/ilhota_rio_itajai_acu_2.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/ilhota_rio_itajai_acu_2/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:08+00:00"
+   }
+  },
+  {
+   "id": "dctv:ilhota_sc412",
+   "kind": "hls",
+   "title": "ILHOTA - SC 412",
+   "subtitle": "O Restaurante Jardins é o lugar perfeito para reunir a família, encontrar os amigos e aproveitar uma refeição cheia de sabor. ❤️\n\nAtendemos em nosso ambiente ou no delivery",
+   "city": "Ilhota",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Jardim Restaurante",
+   "catalog_status": "ONLINE",
+   "lat": -26.90064278681946,
+   "lon": -48.82869580184785,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/ilhota_sc412",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/ilhota_sc412/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/ilhota_sc412",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/ilhota_sc412.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/ilhota_sc412/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:09+00:00"
+   }
+  },
+  {
+   "id": "dctv:ilhota_rio_itajai_acu_1",
+   "kind": "hls",
+   "title": "RIO ITAJAI AÇU",
+   "subtitle": "Câmera mostra a movimentação do Rio Itajaí Açu em Ilhota - SC",
+   "city": "Ilhota",
+   "uf": "SC",
+   "category": "Rios",
+   "partner": "Aida Saúde e Beleza",
+   "catalog_status": "ONLINE",
+   "lat": -26.90076339059785,
+   "lon": -48.82829428055011,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/ilhota_rio_itajai_acu_1",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/ilhota_rio_itajai_acu_1/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/ilhota_rio_itajai_acu_1",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/ilhota_rio_itajai_acu_1.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/ilhota_rio_itajai_acu_1/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:38+00:00"
+   }
+  },
+  {
+   "id": "dctv:imbituba_av_porto",
+   "kind": "hls",
+   "title": "AVENIDA MANOEL FLORENTINO MACHADO",
+   "subtitle": "Av. Manoel Florentino Machado - Vila Alvorada, Imbituba - SC",
+   "city": "Imbituba",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Fabricio Auto Eletrica",
+   "catalog_status": "ONLINE",
+   "lat": -28.22783968,
+   "lon": -48.66863383,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/imbituba_av_porto",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/imbituba_av_porto/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/imbituba_av_porto",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/imbitubaavporto.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/imbituba_av_porto/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-14T17:42:33+00:00"
+   }
+  },
+  {
+   "id": "dctv:imbituba_praia_porto",
+   "kind": "hls",
+   "title": "Praia do Porto de imbituba",
+   "subtitle": "Nossa PETISCARIA fica localizada na PRAIA DO PORTO DE IMBITUBA!!!!! Frutos do mar com qualidade, cerveja gelada! E o melhor, com vista de frente para o mar",
+   "city": "Imbituba",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Petiscaria Praia do Porto",
+   "catalog_status": "ONLINE",
+   "lat": -28.229322076754382,
+   "lon": -48.65866667116458,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/imbituba_praia_porto",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/imbituba_praia_porto/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/imbituba_praia_porto",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/imbituba_praia_porto.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/imbituba_praia_porto/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:37+00:00"
+   }
+  },
+  {
+   "id": "dctv:itajai_morro_cruz_fazenda",
+   "kind": "hls",
+   "title": "BAIRRO FAZENDA - ITAJAÍ",
+   "subtitle": "R. Antônio Menezes Vasconcelos Drumond, 271-355 - Fazenda, Itajaí - SC",
+   "city": "Itajai",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "FastSignal Internet",
+   "catalog_status": "ONLINE",
+   "lat": -26.91844308,
+   "lon": -48.66308213,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itajai_morro_cruz_fazenda",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_morro_cruz_fazenda/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itajai_morro_cruz_fazenda",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itajai_fazenda.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_morro_cruz_fazenda/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:34+00:00"
+   }
+  },
+  {
+   "id": "dctv:itajai_br101_sul",
+   "kind": "hls",
+   "title": "Br 101 - Salseiros - Sentido Sul",
+   "subtitle": "R. Otílio Dalçoquio, 600 - Sl 1 - Salseiros, Itajaí - SC, 88311-560",
+   "city": "Itajai",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Borracharia 101",
+   "catalog_status": "ONLINE",
+   "lat": -26.8822982,
+   "lon": -48.72409933,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itajai_br101_sul",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_br101_sul/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itajai_br101_sul",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/br101sulitajai.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_br101_sul/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:42:41+00:00"
+   }
+  },
+  {
+   "id": "dctv:itajai_canal_porto",
+   "kind": "hls",
+   "title": "CANAL DO PORTO",
+   "subtitle": "R. Cônego Tomás Fontes, 145 - Centro, Itajaí - SC",
+   "city": "Itajai",
+   "uf": "SC",
+   "category": "Marinas",
+   "partner": "FastSignal Internet",
+   "catalog_status": "ONLINE",
+   "lat": -26.90305563,
+   "lon": -48.6605975,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itajai_canal_porto",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_canal_porto/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itajai_canal_porto",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itajai_canal_porto.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_canal_porto/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:42:55+00:00"
+   }
+  },
+  {
+   "id": "dctv:itajai_morro_cruz_cidade",
+   "kind": "hls",
+   "title": "CIDADE DE ITAJAÍ - PANORÂMICA",
+   "subtitle": "R. Antônio Menezes Vasconcelos Drumond, 271-355 - Fazenda, Itajaí - SC",
+   "city": "Itajai",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "FastSignal Internet",
+   "catalog_status": "ONLINE",
+   "lat": -26.91846221,
+   "lon": -48.66308213,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itajai_morro_cruz_cidade",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_morro_cruz_cidade/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itajai_morro_cruz_cidade",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itajai_cidade.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_morro_cruz_cidade/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:43:01+00:00"
+   }
+  },
+  {
+   "id": "dctv:itajai_praia_brava_dom",
+   "kind": "hls",
+   "title": "PRAIA BRAVA - PANORÂMICA - DOM PEPPE",
+   "subtitle": "Bruno França, 402 - Santa Clara, Itajaí - SC",
+   "city": "Itajai",
+   "uf": "SC",
+   "category": "Mirantes",
+   "partner": "Open Trade Comercio Exterior",
+   "catalog_status": "ONLINE",
+   "lat": -26.94858982,
+   "lon": -48.64502922,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itajai_praia_brava_dom",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_praia_brava_dom/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itajai_praia_brava_dom",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/praiabravadom.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_praia_brava_dom/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:21+00:00"
+   }
+  },
+  {
+   "id": "dctv:itajai_itaipava_sc486",
+   "kind": "hls",
+   "title": "SC 486 - ITAIPAVA",
+   "subtitle": "Rod. Antônio Heil, 1743 - Itaipava, Itajaí - SC",
+   "city": "Itajai",
+   "uf": "SC",
+   "category": "Rodovias",
+   "partner": "FastSignal Internet",
+   "catalog_status": "ONLINE",
+   "lat": -26.94484493,
+   "lon": -48.71661625,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itajai_itaipava_sc486",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_itaipava_sc486/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itajai_itaipava_sc486",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itajai_sc486.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_itaipava_sc486/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 9,
+    "checked_at": "2026-12-14T17:43:58+00:00"
+   }
+  },
+  {
+   "id": "dctv:itajai_fast_km12",
+   "kind": "hls",
+   "title": "VISTA RUA REYNOLDO MERLO - ITAIPAVA",
+   "subtitle": "Rod. Antônio Heil - Quilômetro 12, Itajaí - SC",
+   "city": "Itajai",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "FastSignal Internet",
+   "catalog_status": "ONLINE",
+   "lat": -26.95147457,
+   "lon": -48.75683606,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itajai_fast_km12",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_fast_km12/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itajai_fast_km12",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itajai_km12.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itajai_fast_km12/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:44:03+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_br101_norte",
+   "kind": "hls",
+   "title": "ITAPEMA - BR 101 - SENTIDO NORTE",
+   "subtitle": "Hotel Localizado Perto da PRF em Itapema no Bairro Ilhota, com linda vista pro mar",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Blue Sea Hotel",
+   "catalog_status": "ONLINE",
+   "lat": -27.066255123451327,
+   "lon": -48.594925128835406,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_br101_norte",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_br101_norte/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_br101_norte",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_br101_norte.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_br101_norte/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:09+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_br101_sul",
+   "kind": "hls",
+   "title": "ITAPEMA - BR 101 - SENTIDO SUL",
+   "subtitle": "Hotel Localizado Perto da PRF em Itapema no Bairro Ilhota, com linda vista pro mar",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Blue Sea Hotel",
+   "catalog_status": "ONLINE",
+   "lat": -27.0662837849194,
+   "lon": -48.594903671164595,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_br101_sul",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_br101_sul/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_br101_sul",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_br101_sul.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_br101_sul/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:09+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_itwheel",
+   "kind": "hls",
+   "title": "ITAPEMA - IT WHEEL",
+   "subtitle": "A Jet Pier Powersports é mais que uma loja de equipamentos náuticos é uma experiência completa que combina sofisticação, aventura e exclusividade em um dos locais mais privilegiados de Itapema.\n\nLocalizada estrategicamente no Pier O Porto, onde está o Hard Rock Café, oferecemos a única operação náutica com vista 360º sobre o mar, proporcionando experiências inesquecíveis para nossos clientes.",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "JetPier",
+   "catalog_status": "ONLINE",
+   "lat": -27.143733418285528,
+   "lon": -48.585599599999995,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_itwheel",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_itwheel/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_itwheel",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_itwheel.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_itwheel/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:09+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_meia_praia",
+   "kind": "hls",
+   "title": "ITAPEMA - MEIA PRAIA",
+   "subtitle": "A Jet Pier Powersports é mais que uma loja de equipamentos náuticos é uma experiência completa que combina sofisticação, aventura e exclusividade em um dos locais mais privilegiados de Itapema.\n\nLocalizada estrategicamente no Pier O Porto, onde está o Hard Rock Café, oferecemos a única operação náutica com vista 360º sobre o mar, proporcionando experiências inesquecíveis para nossos clientes.",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "JetPier",
+   "catalog_status": "ONLINE",
+   "lat": -27.143714323856475,
+   "lon": -48.585621057670814,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_meia_praia",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_meia_praia/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_meia_praia",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_meia_praia.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_meia_praia/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:43:10+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_mirante_do_encanto",
+   "kind": "hls",
+   "title": "ITAPEMA - MIRANTE DO ENCANTO",
+   "subtitle": "Torre famosa com vista panorâmica da cidade e elevador em vidro de frente para o oceano.",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Portal da Cidade de Itapema",
+   "catalog_status": "OFFLINE",
+   "lat": -27.08748388387429,
+   "lon": -48.60363295767081,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_mirante_do_encanto",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_mirante_do_encanto/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_mirante_do_encanto",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_mirante_do_encanto.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_mirante_do_encanto/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:43:10+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_indaia",
+   "kind": "hls",
+   "title": "ITAPEMA - PANORÂMICA INDAIA",
+   "subtitle": "Restaurante em Itapema com a vista mais DESLUMBRANTE da região! Conheça o Indaiá Restaurante de fondue com mais de 25 anos de tradição em Fondue",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Indaia Eventos",
+   "catalog_status": "ONLINE",
+   "lat": -27.074719373917574,
+   "lon": -48.61305381349378,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_indaia",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_indaia/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_indaia",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_indaia.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_indaia/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-14T17:43:15+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_praia_de_ilhota",
+   "kind": "hls",
+   "title": "ITAPEMA - PRAIA DE ILHOTA",
+   "subtitle": "Onde o luxo encontra as ondas, seu destino de frente para o mar. Sinta a brisa suave do Atlântico e transforme cada momento em uma lembrança inesquecível à beira-mar",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Blue Sea Hotel",
+   "catalog_status": "ONLINE",
+   "lat": -27.066188246663984,
+   "lon": -48.59487148465838,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_praia_de_ilhota",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_praia_de_ilhota/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_praia_de_ilhota",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_praia_de_ilhota.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_praia_de_ilhota/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-14T17:43:16+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_orla_canto_praia",
+   "kind": "hls",
+   "title": "Orla do Canto da Praia",
+   "subtitle": "O melhor restaurante de frutos do mar do Canto da Praia de Itapema, Um gastrobar de decoração marcante e jovial com sacada serve porções mistas e pratos apurados à la carte.",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Frigideiras Restaurante",
+   "catalog_status": "ONLINE",
+   "lat": -27.094913245498336,
+   "lon": -48.61261896931674,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_orla_canto_praia",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_orla_canto_praia/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_orla_canto_praia",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_orla_canto_praia.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_orla_canto_praia/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:43:17+00:00"
+   }
+  },
+  {
+   "id": "dctv:itapema_ponte_suspiro",
+   "kind": "hls",
+   "title": "Ponte do Suspiro - Canto da Praia",
+   "subtitle": "O Melhor em FRUTOS DO MAR PORÇÕES SEQUÊNCIAS À LA CARTE Na BEIRA MAR de Itapema/SC",
+   "city": "Itapema",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Frigideiras Restaurante",
+   "catalog_status": "ONLINE",
+   "lat": -27.094941899637448,
+   "lon": -48.61265115582296,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/itapema_ponte_suspiro",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_ponte_suspiro/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/itapema_ponte_suspiro",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/itapema_ponte_suspiro.jpg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/itapema_ponte_suspiro/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:43:21+00:00"
+   }
+  },
+  {
+   "id": "dctv:joinville_indaia",
+   "kind": "hls",
+   "title": "RUA VISCONDE DE TAUNAY – CENTRO",
+   "subtitle": "Somos os maiores especialistas em eventos do Estado de Santa Catarina.",
+   "city": "Joinville",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "Indaia Eventos",
+   "catalog_status": "ONLINE",
+   "lat": -26.30484514,
+   "lon": -48.85149011,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/joinville_indaia",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/joinville_indaia/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/joinville_indaia",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/joinvilleindaia.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/joinville_indaia/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:43:56+00:00"
+   }
+  },
+  {
+   "id": "dctv:laguna_centro1",
+   "kind": "hls",
+   "title": "CENTRO DE LAGUNA",
+   "subtitle": "cÂMERA DISPONIBILIZADA EM PARCERIA COM A EMPRESA SECONNECT INTERNET - VISTA DO LETREIRO DA CIDADE DE LAGUNA - SC",
+   "city": "Laguna",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "SeConnect Internet",
+   "catalog_status": "ONLINE",
+   "lat": -28.482923,
+   "lon": -48.783376,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/laguna_centro1",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/laguna_centro1/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/laguna_centro1",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/lagunacentro1.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/laguna_centro1/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:43:00+00:00"
+   }
+  },
+  {
+   "id": "dctv:laguna_centro2",
+   "kind": "hls",
+   "title": "CENTRO LAGUNA - MERCADO PÚBLICO",
+   "subtitle": "R. Gustavo Richard, 312 - Centro, Laguna - SC, 88790-000",
+   "city": "Laguna",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "SeConnect Internet",
+   "catalog_status": "ONLINE",
+   "lat": -28.482923,
+   "lon": -48.783376,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/laguna_centro2",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/laguna_centro2/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/laguna_centro2",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/lagunacentro2.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/laguna_centro2/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:43:00+00:00"
+   }
+  },
+  {
+   "id": "dctv:laguna_rodo1",
+   "kind": "hls",
+   "title": "PRAÇA ANITA GARIBALDI",
+   "subtitle": "Praça Republica Juliana, 109 - Centro, Laguna - SC, 88790-000",
+   "city": "Laguna",
+   "uf": "SC",
+   "category": "Praças",
+   "partner": "SeConnect Internet",
+   "catalog_status": "ONLINE",
+   "lat": -28.481377,
+   "lon": -48.783661,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/laguna_rodo1",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/laguna_rodo1/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/laguna_rodo1",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/lagunarodo1.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/laguna_rodo1/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:43:37+00:00"
+   }
+  },
+  {
+   "id": "dctv:laguna_rodo2",
+   "kind": "hls",
+   "title": "RUA ANITA GARIBALDI",
+   "subtitle": "R. Anita Garibaldi, 48 - Progresso, Laguna - SC, 88790-000",
+   "city": "Laguna",
+   "uf": "SC",
+   "category": "Trânsito",
+   "partner": "SeConnect Internet",
+   "catalog_status": "ONLINE",
+   "lat": -28.478906,
+   "lon": -48.784119,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/laguna_rodo2",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/laguna_rodo2/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/laguna_rodo2",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/lagunarodo2.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/laguna_rodo2/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:43:51+00:00"
+   }
+  },
+  {
+   "id": "dctv:navegantes_aero_navega",
+   "kind": "hls",
+   "title": "AEROPORTO DE NAVEGANTES CABECEIRA",
+   "subtitle": "R. Manoel Leopoldo Rocha, 451 - São Domingos, Navegantes - SC",
+   "city": "Navegantes",
+   "uf": "SC",
+   "category": "Aeroportos",
+   "partner": "HighTop Maquinas",
+   "catalog_status": "ONLINE",
+   "lat": -26.88473043,
+   "lon": -48.6577716,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/navegantes_aero_navega",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/navegantes_aero_navega/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/navegantes_aero_navega",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/aeronavega.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/navegantes_aero_navega/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-14T17:42:31+00:00"
+   }
+  },
+  {
+   "id": "dctv:navega_praia_central",
+   "kind": "hls",
+   "title": "Praia Central Navegantes",
+   "subtitle": "Av. Pref. Cirino Adolfo Cabral, 1105 - loja 2 - Centro, Navegantes - SC, 88370-104",
+   "city": "Navegantes",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Open Trade Comercio Exterior",
+   "catalog_status": "ONLINE",
+   "lat": -26.899321,
+   "lon": -48.64379,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/navega_praia_central",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/navega_praia_central/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/navega_praia_central",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/navegapraiacentral.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/navega_praia_central/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 7,
+    "checked_at": "2026-12-14T17:43:21+00:00"
+   }
+  },
+  {
+   "id": "dctv:navega_vg_br470",
+   "kind": "hls",
+   "title": "VOLTA GRANDE - BR 470",
+   "subtitle": "Rod. Ingo Hering, 6800 - Volta Grande, Navegantes - SC",
+   "city": "Navegantes",
+   "uf": "SC",
+   "category": "Rodovias",
+   "partner": "FastSignal Internet",
+   "catalog_status": "ONLINE",
+   "lat": -26.84931824,
+   "lon": -48.69816632,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/navega_vg_br470",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/navega_vg_br470/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/navega_vg_br470",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/navega_br470.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/navega_vg_br470/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 7,
+    "checked_at": "2026-12-14T17:44:03+00:00"
+   }
+  },
+  {
+   "id": "dctv:pescaria_brava_igreja",
+   "kind": "hls",
+   "title": "SC-437 - RODOVIA PEDRO BITTENCOURT",
+   "subtitle": "R. Ari Fernandes Martins, 400, Laguna - SC, 88790-000",
+   "city": "PESCARIA BRAVA",
+   "uf": "SC",
+   "category": "Rodovias",
+   "partner": "SeConnect Internet",
+   "catalog_status": "ONLINE",
+   "lat": -28.38434144,
+   "lon": -48.86631073,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/pescaria_brava_igreja",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/pescaria_brava_igreja/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/pescaria_brava_igreja",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/pescariabravaigreja.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/pescaria_brava_igreja/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:43:58+00:00"
+   }
+  },
+  {
+   "id": "dctv:pomerode_alles_park",
+   "kind": "hls",
+   "title": "Alles Park Pomerode",
+   "subtitle": "",
+   "city": "Pomerode",
+   "uf": "SC",
+   "category": "Turismo",
+   "partner": "Alles Park",
+   "catalog_status": "ONLINE",
+   "lat": -26.74414594,
+   "lon": -49.17691863,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/pomerode_alles_park",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/pomerode_alles_park/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/pomerode_alles_park",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/allespark.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/pomerode_alles_park/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:42:31+00:00"
+   }
+  },
+  {
+   "id": "dctv:portobelo_aero_portaria",
+   "kind": "hls",
+   "title": "AERODROMO COSTA ESMERALDA - PANÔRAMICA",
+   "subtitle": "Rua Aliatar Silva, 1100 - Sertão de Santa Luzia - Porto Belo - SC",
+   "city": "Porto Belo",
+   "uf": "SC",
+   "category": "Aeroportos",
+   "partner": "Condominio Aeronautico Costa Esmeralda",
+   "catalog_status": "ONLINE",
+   "lat": -27.17141471,
+   "lon": -48.61473684,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/portobelo_aero_portaria",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/portobelo_aero_portaria/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/portobelo_aero_portaria",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/aeroportaria.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/portobelo_aero_portaria/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-14T17:42:30+00:00"
+   }
+  },
+  {
+   "id": "dctv:portobelo_aero_pistanorte",
+   "kind": "hls",
+   "title": "AERODROMO COSTA ESMERALDA - PISTA DIREITA",
+   "subtitle": "Rua Aliatar Silva, 1100 - Sertão de Santa Luzia - Porto Belo - SC",
+   "city": "Porto Belo",
+   "uf": "SC",
+   "category": "Aeroportos",
+   "partner": "Condominio Aeronautico Costa Esmeralda",
+   "catalog_status": "ONLINE",
+   "lat": -27.17132881,
+   "lon": -48.61467247,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/portobelo_aero_pistanorte",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/portobelo_aero_pistanorte/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/portobelo_aero_pistanorte",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/aeronorte.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/portobelo_aero_pistanorte/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 7,
+    "checked_at": "2026-12-14T17:42:30+00:00"
+   }
+  },
+  {
+   "id": "dctv:portobelo_aero_pistasul",
+   "kind": "hls",
+   "title": "AERODROMO COSTA ESMERALDA - PISTA ESQUERDA",
+   "subtitle": "Rua Aliatar Silva, 1100 - Sertão de Santa Luzia - Porto Belo - SC",
+   "city": "Porto Belo",
+   "uf": "SC",
+   "category": "Aeroportos",
+   "partner": "Condominio Aeronautico Costa Esmeralda",
+   "catalog_status": "ONLINE",
+   "lat": -27.1713479,
+   "lon": -48.6146081,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/portobelo_aero_pistasul",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/portobelo_aero_pistasul/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/portobelo_aero_pistasul",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/aerosul.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/portobelo_aero_pistasul/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:42:30+00:00"
+   }
+  },
+  {
+   "id": "dctv:porto_belo_praia",
+   "kind": "hls",
+   "title": "PRAIA DE PORTO BELO - VISTA FRENTE",
+   "subtitle": "Oferecemos espaços versáteis e sofisticados para transformar qualquer ocasião em uma celebração memorável e elegante.",
+   "city": "Porto Belo",
+   "uf": "SC",
+   "category": "Praias",
+   "partner": "Porto Belo Hall",
+   "catalog_status": "ONLINE",
+   "lat": -27.15706075,
+   "lon": -48.55628018,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/porto_belo_praia",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/porto_belo_praia/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/porto_belo_praia",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/portobelohall.jpeg"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/porto_belo_praia/index.m3u8"
+   },
+   "status": {
+    "ok": false,
+    "http": 404,
+    "reason": "master 404",
+    "checked_at": "2026-12-14T17:43:22+00:00"
+   }
+  },
+  {
+   "id": "dctv:tubarao_rio",
+   "kind": "hls",
+   "title": "RIO TUBARÃO",
+   "subtitle": "Rua Tubalcain Faraco, 21 - Sl 403 - Centro",
+   "city": "Tubarão",
+   "uf": "SC",
+   "category": "Marinas",
+   "partner": "SeConnect Internet",
+   "catalog_status": "ONLINE",
+   "lat": -28.48005448,
+   "lon": -49.005578,
+   "geo_precision": "catalogo",
+   "source": "Conexão DCTV",
+   "source_url": "https://stream.conexaodctv.com.br/live/tubarao_rio",
+   "play": {
+    "hls": "https://stream.conexaodctv.com.br/live/tubarao_rio/index.m3u8",
+    "embed": "https://stream.conexaodctv.com.br/live/tubarao_rio",
+    "mode": "hlsjs",
+    "poster": "https://portal.conexaodctv.com.br/img/thumb/tubaraorio.png"
+   },
+   "verify": {
+    "hls": "https://stream.conexaodctv.com.br/live/tubarao_rio/index.m3u8"
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-14T17:43:38+00:00"
+   }
+  },
+  {
+   "id": "cet:149",
+   "kind": "cet_frames",
+   "title": "Candido Portinari",
+   "subtitle": "R Paúva, Próximo Anhanguera",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5177,
+   "lon": -46.7203,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": false,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/149/{n}.jpg",
+    "frames": 25,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/149/1.jpg",
+    "frames": 25
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 1589,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "cet:68",
+   "kind": "cet_frames",
+   "title": "Clube Nacional",
+   "subtitle": "Av Marques de São Vicente",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5271,
+   "lon": -46.6644,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": false,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/68/{n}.jpg",
+    "frames": 25,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/68/1.jpg",
+    "frames": 25
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 1744,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "cet:189",
+   "kind": "cet_frames",
+   "title": "Exterior",
+   "subtitle": "R Tabatinguera",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5485,
+   "lon": -46.6363,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": true,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/189/{n}.jpg",
+    "frames": 50,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/189/1.jpg",
+    "frames": 50
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 54,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "cet:48",
+   "kind": "cet_frames",
+   "title": "Francisco Matarazzo",
+   "subtitle": "Shopping Bourbon, Av Pompéia x Viaduto Pompéia",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5262,
+   "lon": -46.669,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": false,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/48/{n}.jpg",
+    "frames": 25,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/48/1.jpg",
+    "frames": 25
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 470,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "cet:78",
+   "kind": "cet_frames",
+   "title": "Jose Vieira de C Mesquita",
+   "subtitle": "Av Marques de São Vicente",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5255,
+   "lon": -46.6685,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": false,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/78/{n}.jpg",
+    "frames": 25,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/78/1.jpg",
+    "frames": 25
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 1565,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "cet:191",
+   "kind": "cet_frames",
+   "title": "Marginal Pinheiros",
+   "subtitle": "Pte Cidade Jardim",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5793,
+   "lon": -46.6906,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": false,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/191/{n}.jpg",
+    "frames": 50,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/191/1.jpg",
+    "frames": 50
+   },
+   "status": {
+    "ok": false,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 193598,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "cet:230",
+   "kind": "cet_frames",
+   "title": "Nossa Senhora da Lapa",
+   "subtitle": "R Clélia, R Barão de Jundiaí",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5251,
+   "lon": -46.7006,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": false,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/230/{n}.jpg",
+    "frames": 50,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/230/1.jpg",
+    "frames": 50
+   },
+   "status": {
+    "ok": true,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 1543,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "cet:23",
+   "kind": "cet_frames",
+   "title": "Paulista",
+   "subtitle": "Av Brigadeiro Luiz Antônio",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5613,
+   "lon": -46.6558,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": false,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/23/{n}.jpg",
+    "frames": 25,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/23/1.jpg",
+    "frames": 25
+   },
+   "status": {
+    "ok": false,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 9640,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  },
+  {
+   "id": "cet:58",
+   "kind": "cet_frames",
+   "title": "Pompéia",
+   "subtitle": "R Guiara, R Prof Alfonso Bovero",
+   "city": "São Paulo",
+   "uf": "SP",
+   "lat": -23.529,
+   "lon": -46.6797,
+   "source": "cetsp.com.br",
+   "source_url": "https://cameras.cetsp.com.br/View/Cam.aspx",
+   "site_flag_ativa": false,
+   "play": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/58/{n}.jpg",
+    "frames": 25,
+    "frame_ms": 1040
+   },
+   "verify": {
+    "frame_url": "https://cameras.cetsp.com.br/Cams/58/1.jpg",
+    "frames": 25
+   },
+   "status": {
+    "ok": false,
+    "http": 200,
+    "content_type": "image/jpeg",
+    "frame_age_s": 10208,
+    "checked_at": "2026-12-14T17:44:47+00:00"
+   }
+  }
+ ]
+}

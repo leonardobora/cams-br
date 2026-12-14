@@ -1,0 +1,15 @@
+Dados (pasta data/) — CC-BY-4.0
+
+O inventário em data/cameras.json e data/conditions.json foi gerado pelo código
+deste repositório a partir de fontes públicas de terceiros. Ele é publicado sob
+Creative Commons Attribution 4.0 (CC-BY-4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Atribuição obrigatória: cada registro já traz os campos "source" e "source_url"
+com o dono da fonte. Ao reutilizar, cite o operador original (ex.: Conexão DCTV,
+CET-SP, DER-PR) além deste projeto.
+
+Limites que a licença não remove:
+- as imagens continuam sendo servidas e pertencendo aos operadores;
+- nada aqui autoriza gravação, reconhecimento facial ou leitura de placas;
+- o projeto não redistribui conteúdo de terceiros, apenas aponta para a origem.

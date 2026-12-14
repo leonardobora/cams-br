@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cams-br — câmeras públicas de PR, SC e SP, com prova de vida</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root{--bg:#0e1116;--panel:#151a21;--line:#232b36;--tx:#e6edf3;--dim:#8b98a8;--ok:#3fb950;--off:#f85149;--acc:#58a6ff}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font:14px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace}
+  #wrap{display:grid;grid-template-columns:330px 1fr;grid-template-rows:auto 1fr;height:100%}
+  header{grid-column:1/-1;display:flex;gap:14px;align-items:baseline;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--panel)}
+  header h1{font-size:14px;margin:0;letter-spacing:.14em;text-transform:uppercase}
+  header .meta{color:var(--dim);font-size:12px}
+  header .spacer{flex:1}
+  .chip{cursor:pointer;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;color:var(--dim);background:transparent}
+  .chip.on{color:var(--tx);border-color:var(--acc)}
+  aside{border-right:1px solid var(--line);overflow:auto;background:var(--panel)}
+  .row{padding:8px 12px;border-bottom:1px solid var(--line);cursor:pointer;display:grid;grid-template-columns:10px 1fr auto;gap:8px;align-items:center}
+  .row:hover{background:#1b222c}
+  .row.sel{background:#1f2937}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--off)}
+  .dot.ok{background:var(--ok)}
+  .dot.ext{background:var(--dim)}
+  .row .t{font-size:13px}
+  .row .s{font-size:11px;color:var(--dim)}
+  .row .uf{font-size:10px;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:1px 4px}
+  #map{height:100%;background:#0b0e13}
+  #player{position:absolute;right:14px;bottom:14px;width:min(680px,calc(100% - 360px));background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:none;z-index:900}
+  #player header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:8px 10px}
+  #player .body{position:relative;background:#000;aspect-ratio:4/3}
+  #player img,#player iframe,#player video{width:100%;height:100%;border:0;object-fit:contain;display:block}
+  #player .foot{padding:6px 10px;font-size:11px;color:var(--dim);display:flex;gap:10px;justify-content:space-between}
+  #player .x{cursor:pointer;color:var(--dim);padding:0 4px}
+  #player .foot a{color:var(--acc);text-decoration:none}
+  #player .foot a:hover{text-decoration:underline}
+  .leaflet-container{background:#0b0e13}
+  .legend{display:flex;flex-wrap:wrap;gap:12px;padding:8px 12px;border-bottom:1px solid var(--line);font-size:11px;color:var(--dim)}
+  .legend span{display:flex;align-items:center;gap:5px}
+  .legend .dot{position:static;flex:0 0 auto}
+  .dia{display:inline-block;width:8px;height:8px;transform:rotate(45deg);background:#f0b429;border:1px solid #7a5a00}
+  .note{padding:10px 12px;font-size:10px;color:var(--dim);border-top:1px solid var(--line);line-height:1.55}
+  .info-btn{margin-left:6px;width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--dim);font:inherit;font-size:12px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+  .info-btn:hover,.info-btn:focus{color:var(--tx);border-color:var(--acc);outline:none}
+  .modal{position:fixed;inset:0;background:rgba(3,6,10,.72);display:flex;align-items:center;justify-content:center;z-index:2000;padding:20px}
+  .modal[hidden]{display:none}
+  .mbox{position:relative;max-width:420px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px 22px}
+  .mbox h2{margin:0 0 10px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+  .mbox p{margin:0 0 10px;font-size:12px;color:var(--dim);line-height:1.6}
+  .mbox ul{margin:0;padding:0;list-style:none;font-size:12.5px}
+  .mbox li{padding:5px 0;border-top:1px solid var(--line)}
+  .mbox li:first-child{border-top:0}
+  .mbox a{color:var(--acc);text-decoration:none}
+  .mbox a:hover{text-decoration:underline}
+  .mx{position:absolute;top:8px;right:10px;background:none;border:0;color:var(--dim);font:inherit;font-size:18px;line-height:1;cursor:pointer}
+  .mx:hover{color:var(--tx)}
+  a.near{color:var(--acc);text-decoration:none;font-size:11.5px;display:inline-block;margin-top:3px}
+  a.near:hover{text-decoration:underline}
+  .pop b{font-size:12.5px}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>cams-br</h1>
+    <span class="meta" id="meta">carregando…</span>
+    <span class="spacer"></span>
+    <span class="chip on" data-f="all">todas</span>
+    <span class="chip" data-f="PR">PR</span>
+    <span class="chip" data-f="SC">SC</span>
+    <span class="chip" data-f="SP">SP</span>
+    <span class="chip" data-f="online">no ar</span>
+    <span class="chip" id="condChip" title="Ocorrências nas rodovias estaduais (DER-PR, WFS aberto)">ocorrências</span>
+    <span class="chip" id="routeChip" title="Corredor Curitiba → Florianópolis (BR-376 + BR-101)">rota CWB→FLN</span>
+    <button class="info-btn" id="infoBtn" title="Sobre e contato" aria-label="Sobre e contato">i</button>
+  </header>
+  <aside>
+    <div class="legend">
+      <span><i class="dot ok"></i>no ar</span>
+      <span><i class="dot ext"></i>externa (sem verificação)</span>
+      <span><i class="dot"></i>fora do ar</span>
+      <span><i class="dia"></i>ocorrência em rodovia</span>
+    </div>
+    <div id="list"></div>
+    <div class="note">As imagens são servidas pelos próprios operadores — nada é gravado aqui.
+      Coordenadas vêm do catálogo do operador ou do OpenStreetMap. Cada câmera tem o link da fonte no player.</div>
+  </aside>
+  <div id="map"></div>
+</div>
+
+<div id="player">
+  <header><b id="p-title">—</b><span class="x" onclick="closePlayer()">✕</span></header>
+  <div class="body" id="p-body"></div>
+  <div class="foot"><span id="p-sub"></span><span><a id="p-src" href="#" target="_blank" rel="noopener">abrir na fonte ↗</a> · <span id="p-status"></span></span></div>
+</div>
+
+<div id="infoModal" class="modal" hidden>
+  <div class="mbox" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+    <button class="mx" id="infoClose" aria-label="fechar">×</button>
+    <h2 id="infoTitle">cams-br</h2>
+    <p>Mapa comunitário de câmeras públicas de rodovias e praias do Paraná, Santa Catarina e São Paulo, com prova de vida e procedência de cada fonte. Nada é gravado aqui.</p>
+    <p>Correções, novas fontes ou ideias — fala comigo:</p>
+    <ul>
+      <li><a href="mailto:contatoboralabs@gmail.com">contatoboralabs@gmail.com</a></li>
+      <li><a href="https://github.com/leonardobora" target="_blank" rel="noopener">github.com/leonardobora</a></li>
+      <li><a href="https://www.linkedin.com/in/leonardobora" target="_blank" rel="noopener">linkedin.com/in/leonardobora</a></li>
+    </ul>
+  </div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
+<script>
+let DATA = [], FILTER = 'all', SEL = null, frameTimer = null;
+
+// Caixa de cobertura: o projeto só tem dado de PR/SC/SP. Sem maxBounds o mapa
+// aceita pan até a Patagônia e passa a impressão de que "não cobre nada".
+// (viscosity só existe como opção do construtor — não há setter no Leaflet 1.9)
+const COVERAGE = [[-30.4,-56.4],[-22.0,-45.6]];
+const map = L.map('map', {zoomControl:true, attributionControl:true,
+  maxBounds: COVERAGE, maxBoundsViscosity: 0.85}).setView([-25.6, -50.2], 7);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19, attribution: '© OpenStreetMap contributors'
+}).addTo(map);
+
+function passes(c){
+  if (ROUTE_ON) return c.lat != null && routeMetrics(c.lat, c.lon).dev <= 25;
+  if (FILTER === 'online') return c.status && c.status.ok;
+  if (['PR','SC','SP'].includes(FILTER)) return c.uf === FILTER;
+  return true;
+}
+
+function stateOf(c){
+  if (c.status && c.status.ok) return 'ok';
+  if (c.kind === 'embed') return 'ext';   // existe, mas o player é de terceiro: não dá para provar daqui
+  return 'off';
+}
+
+function markerIcon(st){
+  const cor = st==='ok' ? '#3fb950' : st==='ext' ? '#8b98a8' : '#f85149';
+  const fundo = st==='ok' ? '#3fb95033' : st==='ext' ? '#8b98a833' : '#f8514933';
+  return L.divIcon({className:'', iconSize:[14,14],
+    html:`<div style="width:12px;height:12px;border-radius:50%;border:2px solid ${cor};background:${fundo}"></div>`});
+}
+
+function render(){
+  const list = document.getElementById('list');
+  let shown = DATA.filter(passes);
+  if (ROUTE_ON){
+    shown = shown.map(c=>({c, m: routeMetrics(c.lat, c.lon)}))
+                 .sort((a,b)=>a.m.km-b.m.km).map(x=>x.c);
+  }
+  list.innerHTML = '';
+  shown.forEach(c=>{
+    const st = stateOf(c);
+    const km = ROUTE_ON ? ` · km ${Math.round(routeMetrics(c.lat, c.lon).km)}` : '';
+    const d = document.createElement('div');
+    d.className = 'row' + (SEL===c.id?' sel':'');
+    d.innerHTML = `<span class="dot ${st}"></span>
+      <span><span class="t">${c.title}</span><br><span class="s">${c.city}${c.category ? ' · ' + c.category : ''}${km} · ${c.source}</span></span>
+      <span class="uf">${c.uf}</span>`;
+    d.onclick = ()=>openCam(c);
+    list.appendChild(d);
+  });
+  const nOk = DATA.filter(c=>stateOf(c)==='ok').length;
+  const nExt = DATA.filter(c=>stateOf(c)==='ext').length;
+  document.getElementById('meta').textContent =
+    `${shown.length}/${DATA.length} câmeras · ${nOk} no ar · ${nExt} externas · ${window.__GEN__}`;
+}
+
+const layer = L.layerGroup().addTo(map);
+
+function plot(){
+  layer.clearLayers();
+  DATA.filter(passes).forEach(c=>{
+    if (c.lat == null) return;
+    const st = stateOf(c);
+    L.marker([c.lat, c.lon], {icon: markerIcon(st), title: c.title})
+      .on('click', ()=>openCam(c)).addTo(layer);
+  });
+}
+
+// Enquadramento robusto: ignora os 2% extremos (um geocode ruim não pode
+// afastar o mapa) e nunca passa de maxZoom, senão 6 câmeras viram um borrão.
+function trimmedBox(cams){
+  const p = cams.filter(c=>c.lat!=null);
+  if (p.length < 3) return null;
+  const lat = p.map(c=>c.lat).sort((a,b)=>a-b), lon = p.map(c=>c.lon).sort((a,b)=>a-b);
+  const i = Math.floor(p.length*0.02), j = Math.max(i, Math.ceil(p.length*0.98)-1);
+  return [[lat[i],lon[i]],[lat[j],lon[j]]];
+}
+function fitTo(cams){
+  const b = trimmedBox(cams);
+  if (b) map.fitBounds(b, {padding:[40,40], maxZoom:8});
+}
+let fitTimer = null;
+window.addEventListener('resize', ()=>{ clearTimeout(fitTimer); fitTimer = setTimeout(()=>{ map.invalidateSize(); fitTo(DATA.filter(passes)); }, 250); });
+
+function closePlayer(){
+  if (typeof linkLayer !== 'undefined') linkLayer.clearLayers();
+  document.getElementById('player').style.display='none';
+  if (frameTimer) { clearInterval(frameTimer); frameTimer=null; }
+  SEL=null; render();
+}
+
+function openCam(c){
+  SEL = c.id;
+  const p = document.getElementById('player');
+  p.style.display='block';
+  document.getElementById('p-title').textContent = c.title;
+  document.getElementById('p-sub').textContent = [c.subtitle, c.partner ? 'parceiro: ' + c.partner : '', c.source].filter(Boolean).join(' — ');
+  const st = c.status || {};
+  const estado = stateOf(c);
+  const src = document.getElementById('p-src');
+  if (c.source_url) { src.href = c.source_url; src.style.display='inline'; }
+  else { src.style.display='none'; }
+  document.getElementById('p-status').textContent = estado === 'ok'
+    ? (st.playlist_age_s != null ? `no ar · imagem de ${st.playlist_age_s} s atrás`
+       : st.frame_age_s != null ? `no ar · imagem de ${st.frame_age_s} s atrás` : 'no ar')
+    : estado === 'ext' ? 'externa — não dá para verificar daqui' : 'fora do ar';
+  const body = document.getElementById('p-body');
+  body.innerHTML = '';
+  if (frameTimer) { clearInterval(frameTimer); frameTimer=null; }
+
+  if (c.kind === 'cet_frames'){
+    const img = document.createElement('img');
+    img.alt = c.title;
+    const url = n => c.play.frame_url.replace('{n}', n);
+    let n = 1;
+    img.src = url(n);
+    body.appendChild(img);
+    img.onerror = ()=>{ document.getElementById('p-status').textContent = 'a imagem não carregou'; };
+    frameTimer = setInterval(()=>{
+      n = (n % c.play.frames) + 1;
+      img.src = url(n);
+    }, c.play.frame_ms || 1040);
+  } else if (c.kind === 'hls' && c.play.mode === 'hlsjs'){
+    // HLS que aceita origem estrangeira (CORS *) — DCTV toca nativo, 1080p
+    const v = document.createElement('video');
+    v.muted = true; v.autoplay = true; v.playsInline = true; v.controls = true;
+    if (c.play.poster) v.poster = c.play.poster;
+    body.appendChild(v);
+    if (window.Hls && window.Hls.isSupported()){
+      const h = new window.Hls({lowLatencyMode:false, maxBufferLength:12});
+      h.loadSource(c.play.hls); h.attachMedia(v);
+      h.on(window.Hls.Events.ERROR, (_, d)=>{ if (d.fatal) document.getElementById('p-status').textContent='vídeo indisponível agora'; });
+    } else { v.src = c.play.hls; }
+    v.play().catch(()=>{});
+  } else if (c.kind === 'hls' && c.play.embed){
+    // O HLS direto do LogicaHost barra origem estranha (403 com Origin: 127.0.0.1)
+    // e manda segmento com sessao: no curl funciona, no browser nao. O player do
+    // provedor e o caminho que ele mesmo suporta — embeda e deixa ele negociar.
+    const f = document.createElement('iframe');
+    f.src = c.play.embed; f.allow = 'autoplay; encrypted-media; fullscreen';
+    f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
+    body.appendChild(f);
+  } else if (c.kind === 'hls'){
+    const v = document.createElement('video');
+    v.muted = true; v.autoplay = true; v.playsInline = true; v.controls = true;
+    if (c.play.poster) v.poster = c.play.poster;
+    body.appendChild(v);
+    if (window.Hls && window.Hls.isSupported()){
+      const h = new window.Hls({lowLatencyMode:false, maxBufferLength:12});
+      h.loadSource(c.play.hls); h.attachMedia(v);
+      h.on(window.Hls.Events.ERROR, (_, d)=>{ if (d.fatal) document.getElementById('p-status').textContent='vídeo indisponível agora'; });
+    } else { v.src = c.play.hls; }
+    v.play().catch(()=>{});
+  } else if (c.play && c.play.embed){
+    const f = document.createElement('iframe');
+    f.src = c.play.embed;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
+    body.appendChild(f);
+  } else {
+    body.innerHTML = '<div style="padding:16px;color:#8b98a8">esta fonte não tem player público</div>';
+  }
+  render();
+}
+
+document.querySelectorAll('.chip').forEach(ch=>{
+  ch.onclick = ()=>{
+    if (!ch.dataset.f) return;              // o chip de ocorrências tem handler próprio
+    document.querySelectorAll('.chip[data-f]').forEach(x=>x.classList.remove('on'));
+    ch.classList.add('on');
+    FILTER = ch.dataset.f;
+    render(); plot(); fitTo(DATA.filter(passes));
+  };
+});
+
+// ---------------------------------------------------------------------------
+// Camada não-vídeo: ocorrências nas rodovias estaduais (DER-PR, WFS do GeoServer).
+// É o que a câmera não mostra: obra, interdição, desastre natural, com km.
+// ---------------------------------------------------------------------------
+let CONDS = [], condOn = true;
+const condLayer = L.layerGroup().addTo(map);
+
+function condIcon(){
+  return L.divIcon({className:'', iconSize:[12,12],
+    html:'<div style="width:10px;height:10px;transform:rotate(45deg);background:#f0b429;border:1px solid #7a5a00"></div>'});
+}
+
+// linha tracejada entre a ocorrência e a câmera escolhida — a ponte texto↔imagem
+const linkLayer = L.layerGroup().addTo(map);
+
+function nearestHtml(o){
+  const ns = (o.nearest || []).slice(0, 2);
+  if (!ns.length) return '<div style="color:#8b98a8;font-size:11px;margin-top:4px">nenhuma câmera mapeada perto</div>';
+  return '<div style="margin-top:6px;border-top:1px solid #232b36;padding-top:5px">' +
+    ns.map(n => `<a href="#" class="near" data-cam="${n.id}">▸ ${n.km} km · ${n.title.slice(0, 30)}${n.online ? '' : ' (fora do ar)'}</a>`).join('<br>') +
+    '</div>';
+}
+
+function showNear(id, o){
+  const c = DATA.find(x => x.id === id);
+  if (!c || c.lat == null) return;
+  linkLayer.clearLayers();
+  L.polyline([[o.lat, o.lon], [c.lat, c.lon]], {color:'#f0b429', weight:2.5, dashArray:'6 5', opacity:.95}).addTo(linkLayer);
+  L.circleMarker([c.lat, c.lon], {radius:6, color:'#f0b429', weight:2, fill:false}).addTo(linkLayer);
+  map.fitBounds([[o.lat, o.lon], [c.lat, c.lon]], {padding:[90, 90], maxZoom:11});
+  openCam(c);
+}
+
+function plotConds(){
+  condLayer.clearLayers();
+  if (!condOn) return;
+  CONDS.forEach(o=>{
+    if (o.lat == null) return;
+    const km = o.km_start === o.km_end ? `km ${o.km_start}` : `km ${o.km_start}–${o.km_end}`;
+    const m = L.marker([o.lat, o.lon], {icon: condIcon(), title: `${o.road} ${km}`})
+      .bindPopup(`<div class="pop"><b>${o.road} · ${km}</b><br>${o.type}<br>`
+        + `<span style="color:#8b98a8">${o.situation}${o.cause ? ' — ' + o.cause : ''}</span><br>`
+        + `<small style="color:#6f7d8c">${o.stretch || ''}</small>${nearestHtml(o)}</div>`)
+      .addTo(condLayer);
+    m.on('popupopen', e=>{
+      e.popup.getElement().querySelectorAll('a.near').forEach(a=>{
+        a.onclick = ev=>{ ev.preventDefault(); showNear(a.dataset.cam, o); };
+      });
+    });
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Modo rota: corredor Curitiba -> Florianópolis (BR-376 + BR-101). O traçado é
+// aproximado; o que importa é ordenar as câmeras por km a partir de Curitiba e
+// mostrar só quem está a até 25 km do corredor — é o que responde "o que eu
+// vejo no caminho da praia".
+// ---------------------------------------------------------------------------
+const ROUTE = [[-25.4284,-49.2733],[-25.53,-49.20],[-25.93,-49.18],[-26.03,-48.85],[-26.304,-48.846],
+  [-26.37,-48.72],[-26.63,-48.68],[-26.76,-48.67],[-26.80,-48.65],[-26.99,-48.63],
+  [-27.09,-48.61],[-27.16,-48.55],[-27.24,-48.63],[-27.49,-48.66],[-27.59,-48.55]];
+let ROUTE_ON = false;
+const routeLayer = L.layerGroup().addTo(map);
+
+function havKm(a, b){
+  const R = 6371, r = Math.PI/180;
+  const dlat = (b[0]-a[0])*r, dlon = (b[1]-a[1])*r;
+  const h = Math.sin(dlat/2)**2 + Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dlon/2)**2;
+  return 2*R*Math.asin(Math.sqrt(h));
+}
+
+// projeta o ponto no segmento mais próximo e devolve {dev: desvio em km, km: distância acumulada}
+function routeMetrics(lat, lon){
+  let best = 1e9, bestKm = 0, acc = 0;
+  for (let i=0;i<ROUTE.length-1;i++){
+    const a = ROUTE[i], b = ROUTE[i+1], L = havKm(a,b);
+    const ax=a[1], ay=a[0], bx=b[1], by=b[0];
+    let t = ((lon-ax)*(bx-ax)+(lat-ay)*(by-ay)) / ((bx-ax)**2 + (by-ay)**2);
+    t = Math.max(0, Math.min(1, t));
+    const d = havKm([lat,lon], [a[0]+t*(b[0]-a[0]), a[1]+t*(b[1]-a[1])]);
+    if (d < best){ best = d; bestKm = acc + t*L; }
+    acc += L;
+  }
+  return {dev: best, km: bestKm};
+}
+
+// Voa deixando o ponto um pouco acima/esquerda do centro: o player ocupa o
+// canto inferior direito e, centralizado, o mapa ficava escondido atrás dele.
+function flyToOffset(lat, lon, z){
+  const p = map.project([lat, lon], z);
+  const alvo = map.unproject(p.add(L.point(300, 170)), z);
+  map.flyTo(alvo, z, {duration: 1.3});
+}
+
+function toggleRoute(){
+  ROUTE_ON = !ROUTE_ON;
+  document.getElementById('routeChip').classList.toggle('on', ROUTE_ON);
+  routeLayer.clearLayers();
+  if (ROUTE_ON){
+    L.polyline(ROUTE, {color:'#58a6ff', weight:3, opacity:.85}).addTo(routeLayer);
+    [['Curitiba', ROUTE[0]], ['Florianópolis', ROUTE[ROUTE.length-1]]].forEach(([nome, pt])=>{
+      L.marker(pt, {icon: L.divIcon({className:'', iconSize:[10,10],
+        html:'<div style="width:9px;height:9px;border-radius:50%;background:#58a6ff;border:1px solid #0e1116"></div>'})})
+        .bindTooltip(nome).addTo(routeLayer);
+    });
+    condOn = false; document.getElementById('condChip').classList.remove('on'); plotConds();
+  }
+  render(); plot();
+  fitTo(DATA.filter(passes));
+}
+
+document.getElementById('routeChip').onclick = toggleRoute;
+
+// Botão (i) do cabeçalho: sobre + contato. Fecha no ×, no clique fora e no Esc.
+const infoModal = document.getElementById('infoModal');
+document.getElementById('infoBtn').onclick = ()=>{ infoModal.hidden = false; };
+document.getElementById('infoClose').onclick = ()=>{ infoModal.hidden = true; };
+infoModal.onclick = e=>{ if (e.target === infoModal) infoModal.hidden = true; };
+document.addEventListener('keydown', e=>{ if (e.key === 'Escape') infoModal.hidden = true; });
+
+document.getElementById('condChip').onclick = ()=>{
+  condOn = !condOn;
+  document.getElementById('condChip').classList.toggle('on', condOn);
+  plotConds();
+};
+
+fetch('data/conditions.json').then(r=>r.json()).then(c=>{
+  CONDS = c.occurrences || [];
+  const chip = document.getElementById('condChip');
+  chip.textContent = `ocorrências ${c.open != null ? c.open : CONDS.length}`;
+  chip.classList.toggle('on', condOn);
+  plotConds();
+}).catch(()=>{ /* sem camada de condições, o mapa segue */ });
+
+fetch('data/cameras.json').then(r=>r.json()).then(js=>{
+  DATA = js.cameras;
+  window.__GEN__ = js.generated_at.replace('T',' ').replace('+00:00',' UTC');
+  render(); plot();
+  // enquadra só o que está no ar, dentro da caixa de cobertura
+  fitTo(DATA.filter(c=>c.status && c.status.ok && passes(c)));
+}).catch(e=>{
+  document.getElementById('meta').textContent = 'falha ao ler data/cameras.json: ' + e;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# cache de raspagem e geocodificação
+cache/
+
+# artefatos de gravação (regerados por scripts/record_demo.py)
+out/
+
+# derivados de screenshot
+docs/*-small.*
+
+# python
+__pycache__/
+*.pyc
+
+# editor / SO
+.DS_Store
+*.swp

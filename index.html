@@ -58,9 +58,34 @@
   a.near{color:var(--acc);text-decoration:none;font-size:11.5px;display:inline-block;margin-top:3px}
   a.near:hover{text-decoration:underline}
   .pop b{font-size:12.5px}
+  /* Tela de entrada (splash): câmera + bandeira, CAMS-BR pulsando, clique entra no mapa. */
+  #splash{position:fixed;inset:0;z-index:3000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;cursor:pointer;background:radial-gradient(circle at 50% 44%,#17212c 0%,#0e1116 58%,#06080b 100%);user-select:none}
+  #splash[hidden]{display:none}
+  #splash .sp-flags{display:flex;gap:16px;font-size:clamp(44px,9vw,72px);line-height:1;filter:drop-shadow(0 0 20px rgba(88,166,255,.22))}
+  #splash .sp-name{margin-top:6px;padding-left:.24em;font-size:clamp(36px,11vw,100px);font-weight:700;letter-spacing:.24em;color:var(--tx);animation:pulse 2.1s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.58;text-shadow:0 0 0 rgba(88,166,255,0)}50%{opacity:1;text-shadow:0 0 26px rgba(88,166,255,.55),0 0 64px rgba(63,185,80,.22)}}
+  #splash .sp-rule{width:min(280px,60vw);height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:4px 0}
+  #splash .sp-sub{color:var(--dim);font-size:clamp(11px,2.4vw,14px)}
+  #splash .sp-meta{color:var(--ok);font-size:12px;min-height:1.2em}
+  #splash .sp-hint{margin-top:14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);animation:blink 2.1s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:.55}50%{opacity:1}}
+  #splash .sp-foot{position:absolute;bottom:18px;font-size:10px;color:var(--dim)}
+  #splash .sp-foot a{color:var(--dim);text-decoration:none}
+  #splash .sp-foot a:hover{color:var(--acc)}
+  @media (prefers-reduced-motion:reduce){#splash .sp-name,#splash .sp-hint{animation:none;opacity:1}}
 </style>
 </head>
 <body>
+<div id="splash" role="button" tabindex="0" aria-label="entrar no mapa">
+  <div class="sp-flags"><span aria-hidden="true">📷</span><span aria-hidden="true">🇧🇷</span></div>
+  <div class="sp-name">CAMS-BR</div>
+  <div class="sp-rule"></div>
+  <div class="sp-sub">câmeras públicas de PR, SC e SP — com prova de vida</div>
+  <div class="sp-meta" id="spMeta"></div>
+  <div class="sp-hint">clique para entrar</div>
+  <div class="sp-foot">projeto comunitário · <a href="https://github.com/leonardobora/cams-br" target="_blank" rel="noopener" onclick="event.stopPropagation()">github.com/leonardobora/cams-br</a></div>
+</div>
+
 <div id="wrap">
   <header>
     <h1>cams-br</h1>
@@ -100,6 +125,7 @@
     <button class="mx" id="infoClose" aria-label="fechar">×</button>
     <h2 id="infoTitle">cams-br</h2>
     <p>Mapa comunitário de câmeras públicas de rodovias e praias do Paraná, Santa Catarina e São Paulo, com prova de vida e procedência de cada fonte. Nada é gravado aqui.</p>
+    <p>O projeto é aberto: <a href="https://github.com/leonardobora/cams-br" target="_blank" rel="noopener">github.com/leonardobora/cams-br</a> — abra uma PR com uma fonte nova, corrija uma coordenada ou faça o seu fork.</p>
     <p>Correções, novas fontes ou ideias — fala comigo:</p>
     <ul>
       <li><a href="mailto:contatoboralabs@gmail.com">contatoboralabs@gmail.com</a></li>
@@ -421,9 +447,23 @@ fetch('data/conditions.json').then(r=>r.json()).then(c=>{
   plotConds();
 }).catch(()=>{ /* sem camada de condições, o mapa segue */ });
 
+// Tela de entrada: o mapa carrega por baixo; o clique (ou Enter/Espaço) entra.
+// Gravações de tela e atalhos passam por cima com #mapa; quem já entrou na aba não vê de novo.
+const splash = document.getElementById('splash');
+function enterMap(){
+  splash.hidden = true;
+  try { sessionStorage.setItem('camsSplash', '0'); } catch(_){}
+  map.invalidateSize();
+}
+if (location.hash === '#mapa' || (()=>{ try { return sessionStorage.getItem('camsSplash') === '0'; } catch(_){ return false; } })()) splash.hidden = true;
+splash.addEventListener('click', enterMap);
+splash.addEventListener('keydown', e=>{ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); enterMap(); } });
+
 fetch('data/cameras.json').then(r=>r.json()).then(js=>{
   DATA = js.cameras;
   window.__GEN__ = js.generated_at.replace('T',' ').replace('+00:00',' UTC');
+  const spm = document.getElementById('spMeta');
+  if (spm) spm.textContent = `${DATA.length} câmeras · ${DATA.filter(c=>stateOf(c)==='ok').length} no ar agora`;
   render(); plot();
   // enquadra só o que está no ar, dentro da caixa de cobertura
   fitTo(DATA.filter(c=>c.status && c.status.ok && passes(c)));

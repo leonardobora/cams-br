@@ -176,7 +176,7 @@ def main() -> int:
         url = args.url
     else:
         port = free_port()
-        url = f"http://127.0.0.1:{port}/"
+        url = f"http://127.0.0.1:{port}/#mapa"
         server = subprocess.Popen([sys.executable, "-m", "http.server", str(port),
                                    "--bind", "127.0.0.1"], cwd=ROOT,
                                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

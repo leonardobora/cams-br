@@ -1,10 +1,13 @@
 # cams-br
 
+**No ar:** https://leonardobora.github.io/cams-br/ — a entrada é uma tela simples
+(📷🇧🇷 **CAMS-BR** pulsando); o clique abre o mapa. Tudo em PT-BR.
+
 Inventário de câmeras públicas brasileiras com **prova de vida**. Não é um clone
 do World Watcher: é a camada que falta antes dele — saber **quais** fontes públicas
 existem, **como** se fala com cada uma e **se estão no ar agora**.
 
-Estado no snapshot de 14/12/2026 (22:18 UTC): **136 câmeras inventariadas, 106 no ar**
+Estado no snapshot de 14/12/2026 (22:34 UTC): **136 câmeras inventariadas, 105 no ar**
 (PR 33 · SC 91 · SP 12) e **8 ocorrências abertas** em rodovias estaduais do PR.
 O CI refaz o inventário 1×/dia e versiona o resultado; a contagem viva está em
 `data/cameras.json` (`count`, `online`, `generated_at`).
@@ -12,7 +15,7 @@ O CI refaz o inventário 1×/dia e versiona o resultado; a contagem viva está e
 ### Modo rota (Curitiba → Florianópolis)
 
 Chip **rota CWB→FLN** no cabeçalho: desenha o corredor (BR-376 + BR-101), mantém só as
-câmeras a até 25 km do traçado (74 de 133) e ordena a lista por **km a partir de
+câmeras a até 25 km do traçado (74 das 136) e ordena a lista por **km a partir de
 Curitiba** — km 13 (saída de Curitiba), 123 (Joinville), 194 (BR-101 em Itajaí), 216
 (Itapema). O traçado é aproximado por waypoints; o que vale é a ordenação e o filtro.
 `scripts/record_route_demo.py` grava a demo de rota (9:16 e 16:9, com legendas
@@ -59,9 +62,30 @@ python3 build.py --no-geo        # sem Nominatim
 ```
 
 O site publicado fica em **https://leonardobora.github.io/cams-br/** e é regerado pelo
-GitHub Actions (`.github/workflows/pages.yml`): a cada push em `main` e a cada 4 h,
-quando o CI roda o `build.py` contra as fontes e publica `index.html` + `data/*.json`.
-Se o build falhar, o deploy cai nos dados versionados.
+GitHub Actions (`.github/workflows/pages.yml`): **push em `main`** publica exatamente o
+`data/` versionado; **schedule** (1×/dia, 09:17 UTC) e **workflow_dispatch** rodam o
+`build.py --uf PR,SC,SP`, committam o `data/` atualizado com `[skip ci]` e publicam.
+Há uma guarda de sanidade: se o build do runner trouxer menos de 90% das câmeras do
+repo (já aconteceu de o catálogo DCTV responder 502 para o runner), o deploy cai nos
+dados versionados. Para forçar uma atualização sem esperar o horário:
+`gh workflow run pages.yml`.
+
+## Contribua — PRs e forks
+
+O projeto é aberto justamente para ser melhorado por quem está lendo. Código MIT,
+dados CC-BY-4.0 com atribuição por fonte (`LICENSE`, `LICENSE-DATA`).
+
+- **Abra uma PR** com: fonte nova (um adaptador em `build.py` + a linha dela na
+  tabela de fontes acima), coordenada corrigida, município faltando, ou melhoria de UI.
+  Uma fonte por PR, com a URL pública e o resultado medido por
+  `python3 scripts/verify_data.py --uf UF`. Detalhes em [`CONTRIBUTING.md`](CONTRIBUTING.md).
+- **Abra uma issue** para câmera que não abre, fonte que mudou de endereço, erro de
+  coordenada ou ideia de camada nova (rodovia, ônibus, nível de rio).
+- **Forke e faça a sua versão.** É o caminho esperado: `python3 build.py --uf SUA_UF`,
+  `./serve.sh` e o seu fork no ar pelo seu GitHub Pages. Se o seu fork cobrir outra
+  região ou souber mais de SC que este repo, ótimo — o dado é aberto.
+- **Regra única:** nada de proxy, restream, gravação ou indexação de rosto/placa, e
+  nada de contornar login/token. O resto é conversa na PR.
 
 ## Fontes — medido em 14/12/2026
 

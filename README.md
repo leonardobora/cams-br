@@ -4,8 +4,10 @@ Inventário de câmeras públicas brasileiras com **prova de vida**. Não é um 
 do World Watcher: é a camada que falta antes dele — saber **quais** fontes públicas
 existem, **como** se fala com cada uma e **se estão no ar agora**.
 
-Estado em 14/12/2026 (17:44 UTC): **133 câmeras inventariadas, 106 no ar** (PR 33 · SC 91 · SP 9)
-e **8 ocorrências abertas** em rodovias estaduais do PR.
+Estado no snapshot de 14/12/2026 (22:18 UTC): **136 câmeras inventariadas, 106 no ar**
+(PR 33 · SC 91 · SP 12) e **8 ocorrências abertas** em rodovias estaduais do PR.
+O CI refaz o inventário 1×/dia e versiona o resultado; a contagem viva está em
+`data/cameras.json` (`count`, `online`, `generated_at`).
 
 ### Modo rota (Curitiba → Florianópolis)
 

@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # a cada 4 h; o build completo leva ~5 min
-    - cron: '17 */4 * * *'
+    # 1x/dia, 06:17 em Brasília; o build completo leva ~9 min no runner
+    - cron: '17 9 * * *'
   workflow_dispatch:
 
 permissions:
@@ -27,12 +27,41 @@ jobs:
         with:
           python-version: '3.12'
 
-      # No schedule (e a cada push) o inventario e refeito contra as fontes.
-      # Se alguma fonte bloquear o runner, o deploy cai nos dados versionados
-      # em vez de publicar um JSON meio construido.
-      - name: Atualizar inventario
+      - name: Contagem versionada (referência do guarda)
+        run: echo "COUNT_ANTES=$(python3 -c "import json;print(json.load(open('data/cameras.json'))['count'])")" >> "$GITHUB_ENV"
+
+      # O runner é nos EUA e o catálogo da DCTV (SC) já respondeu 502 uma vez
+      # daqui; espera curta com retry antes de desistir da atualização.
+      - name: Checar catálogo DCTV
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: |
+          for i in 1 2 3 4 5; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -m 25 \
+              https://painel.conexaodctv.com.br/api/get-cameras.php || true)
+            echo "tentativa $i: HTTP $code"
+            [ "$code" = "200" ] && exit 0
+            sleep 15
+          done
+          exit 1
+
+      # Em push, publica exatamente o que está no repo. Em schedule/dispatch,
+      # refaz o inventário contra as fontes.
+      - name: Atualizar inventário
+        if: github.event_name != 'push'
         continue-on-error: true
         run: python3 build.py --uf PR,SC,SP
+
+      - name: Guarda de sanidade
+        if: github.event_name != 'push'
+        run: |
+          ANTES="$COUNT_ANTES"
+          DEPOIS=$(python3 -c "import json;print(json.load(open('data/cameras.json'))['count'])")
+          echo "antes=$ANTES depois=$DEPOIS"
+          if [ "$DEPOIS" -lt $((ANTES * 9 / 10)) ]; then
+            echo "::warning::build degradado ($DEPOIS de $ANTES câmeras) — publicando os dados versionados"
+            git checkout -- data/
+          fi
 
       - name: Montar _site
         run: |
@@ -40,11 +69,7 @@ jobs:
           cp index.html _site/
           cp data/cameras.json data/conditions.json _site/data/
           touch _site/.nojekyll
-          python3 - <<'EOF'
-          import json, datetime
-          d = json.load(open('_site/data/cameras.json'))
-          print('publicado:', d.get('count'), 'cameras,', d.get('online'), 'no ar,', d.get('generated_at'))
-          EOF
+          python3 -c "import json;d=json.load(open('_site/data/cameras.json'));print('publicado:',d['count'],'cameras,',d['online'],'no ar,',d['generated_at'])"
 
       - uses: actions/upload-pages-artifact@v3
         with:

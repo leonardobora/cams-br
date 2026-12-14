@@ -143,7 +143,7 @@ def write_frames(frames, outdir: Path) -> Path:
 def encodar(listfile: Path, raw: Path):
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
-        "-i", str(listfile), "-vf", "fps=30,format=yuv420p",
+        "-i", str(listfile), "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2,fps=30,format=yuv420p",
         "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", str(raw)], check=True)
 
     # 16:9 1080p (LinkedIn)

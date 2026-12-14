@@ -50,11 +50,12 @@ def esc(t: str) -> str:
              .replace("'", "").replace("%", "\\%"))
 
 
-def encodar_com_legendas(listfile: Path, marks: list[tuple[float, str]], raw: Path):
+def encodar_com_legendas(listfile: Path, marks: list[tuple[float, str]], raw: Path,
+                         legendas: bool = True):
     # legendas: cada marca vale ate a proxima; a ultima fica ate o fim.
     # primeiro passo: sem legenda, so para medir a duracao real
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
-                    "-i", str(listfile), "-vf", "fps=30,format=yuv420p",
+                    "-i", str(listfile), "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2,fps=30,format=yuv420p",
                     "-c:v", "libx264", "-crf", "20", "-preset", "veryfast",
                     str(OUT / "demo-rota-silent.mp4")], check=True)
     dur_total = float(subprocess.run(
@@ -72,14 +73,20 @@ def encodar_com_legendas(listfile: Path, marks: list[tuple[float, str]], raw: Pa
             f"box=1:boxcolor=0x0e1116@0.85:boxborderw=14:x=(w-text_w)/2:y=h-120:"
             f"enable='between(t,{t0:.2f},{t1:.2f})'")
 
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(OUT / "demo-rota-silent.mp4"),
-                    "-vf", ",".join(partes), "-c:v", "libx264", "-crf", "20",
-                    "-preset", "veryfast", str(raw)], check=True)
+    if legendas:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(OUT / "demo-rota-silent.mp4"),
+                        "-vf", ",".join(partes), "-c:v", "libx264", "-crf", "20",
+                        "-preset", "veryfast", str(raw)], check=True)
+    else:
+        # base limpa: sem legenda queimada, para receber narração + legendas via ASS
+        raw = OUT / "demo-rota-silent.mp4"
+        print("  base limpa (sem legendas queimadas)")
 
+    base = "demo-rota" if legendas else "demo-rota-limpo"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
                     "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0e1116",
                     "-c:v", "libx264", "-crf", "21", "-preset", "veryfast",
-                    "-movflags", "+faststart", str(OUT / "demo-rota-16x9.mp4")], check=True)
+                    "-movflags", "+faststart", str(OUT / f"{base}-16x9.mp4")], check=True)
 
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
                     "-filter_complex",
@@ -87,9 +94,9 @@ def encodar_com_legendas(listfile: Path, marks: list[tuple[float, str]], raw: Pa
                     "[b]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=28,eq=brightness=-0.12[bg];"
                     "[a]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,format=yuv420p",
                     "-c:v", "libx264", "-crf", "21", "-preset", "veryfast",
-                    "-movflags", "+faststart", str(OUT / "demo-rota-9x16.mp4")], check=True)
+                    "-movflags", "+faststart", str(OUT / f"{base}-9x16.mp4")], check=True)
 
-    for f in ("demo-rota-16x9.mp4", "demo-rota-9x16.mp4"):
+    for f in (f"{base}-16x9.mp4", f"{base}-9x16.mp4"):
         print(f"  {f}: {(OUT / f).stat().st_size / 1024:.0f} KB")
     print("duracao:", round(dur_total, 1), "s")
 
@@ -97,6 +104,8 @@ def encodar_com_legendas(listfile: Path, marks: list[tuple[float, str]], raw: Pa
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--keep", action="store_true")
+    ap.add_argument("--limpo", action="store_true",
+                    help="sem legendas queimadas: gera a base para a versão com narração")
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
 
@@ -171,7 +180,7 @@ def main() -> int:
         server.terminate()
 
     print("marcas:", [(round(t, 1), s[:28]) for t, s in marks])
-    encodar_com_legendas(listfile, marks, OUT / "demo-rota-raw.mp4")
+    encodar_com_legendas(listfile, marks, OUT / "demo-rota-raw.mp4", legendas=not args.limpo)
     if not args.keep:
         shutil.rmtree(OUT / "frames-rota", ignore_errors=True)
     return 0

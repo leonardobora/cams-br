@@ -1,7 +1,7 @@
 {
  "source": "DER-PR (WebGIS/WFS)",
  "source_url": "https://sider.der.pr.gov.br/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=derpr:VGEOOCORRENCIA&outputFormat=application/json",
- "fetched_at": "2026-12-14T22:34:35+00:00",
+ "fetched_at": "2026-12-16T04:35:32+00:00",
  "count": 8,
  "occurrences": [
   {
@@ -83,10 +83,10 @@
      "title": "Avenida Distrito Federal em Paranavaí",
      "city": "Paranavaí",
      "uf": "PR",
-     "km": 62.0,
+     "km": 62.1,
      "online": true,
-     "lat": -23.084465,
-     "lon": -52.4662165
+     "lat": -23.0829545,
+     "lon": -52.4656234
     },
     {
      "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
@@ -97,6 +97,54 @@
      "online": false,
      "lat": -22.93209,
      "lon": -53.10025
+    }
+   ]
+  },
+  {
+   "id": 6613,
+   "road": "PRC466",
+   "stretch": "ENTR. BR-153 - RIO IGUAÇU (PONTE M. RIBAS) (UNIÃO DA VITÓRIA)",
+   "km_start": 429.9,
+   "km_end": 432.83,
+   "type": "DC - Desastre Naturais",
+   "situation": "A solucionar",
+   "cause": "Chuvas prolongadas",
+   "condition": "Tráfego apenas de veículos leves",
+   "ends_at": null,
+   "open": true,
+   "lat": -26.217295,
+   "lon": -51.107007,
+   "geometry": "LineString",
+   "nearest": [
+    {
+     "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",
+     "title": "Praça do Chafariz/Estação em Porto União",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 2.4,
+     "online": true,
+     "lat": -26.2046,
+     "lon": -51.08698
+    },
+    {
+     "id": "pdc:uniaodavitoria:ponte-jose-richa",
+     "title": "Ponte José Richa em União da Vitória",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 3.1,
+     "online": true,
+     "lat": -26.2272154,
+     "lon": -51.0782038
+    },
+    {
+     "id": "pdc:uniaodavitoria:morro-da-cruz",
+     "title": "Morro da Cruz em Porto União",
+     "city": "União da Vitória",
+     "uf": "PR",
+     "km": 7.4,
+     "online": true,
+     "lat": -26.2406,
+     "lon": -51.03798
     }
    ]
   },
@@ -133,8 +181,8 @@
      "uf": "PR",
      "km": 127.7,
      "online": true,
-     "lat": -23.084465,
-     "lon": -52.4662165
+     "lat": -23.0829545,
+     "lon": -52.4656234
     },
     {
      "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
@@ -181,8 +229,8 @@
      "uf": "PR",
      "km": 205.6,
      "online": true,
-     "lat": -23.084465,
-     "lon": -52.4662165
+     "lat": -23.0829545,
+     "lon": -52.4656234
     },
     {
      "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",
@@ -286,54 +334,6 @@
      "city": "União da Vitória",
      "uf": "PR",
      "km": 6.4,
-     "online": true,
-     "lat": -26.2406,
-     "lon": -51.03798
-    }
-   ]
-  },
-  {
-   "id": 6613,
-   "road": "PRC466",
-   "stretch": "ENTR. BR-153 - RIO IGUAÇU (PONTE M. RIBAS) (UNIÃO DA VITÓRIA)",
-   "km_start": 429.9,
-   "km_end": 432.83,
-   "type": "DC - Desastre Naturais",
-   "situation": "A solucionar",
-   "cause": "Chuvas prolongadas",
-   "condition": "Tráfego apenas de veículos leves",
-   "ends_at": null,
-   "open": true,
-   "lat": -26.217295,
-   "lon": -51.107007,
-   "geometry": "LineString",
-   "nearest": [
-    {
-     "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",
-     "title": "Praça do Chafariz/Estação em Porto União",
-     "city": "União da Vitória",
-     "uf": "PR",
-     "km": 2.4,
-     "online": true,
-     "lat": -26.2046,
-     "lon": -51.08698
-    },
-    {
-     "id": "pdc:uniaodavitoria:ponte-jose-richa",
-     "title": "Ponte José Richa em União da Vitória",
-     "city": "União da Vitória",
-     "uf": "PR",
-     "km": 3.1,
-     "online": true,
-     "lat": -26.2272154,
-     "lon": -51.0782038
-    },
-    {
-     "id": "pdc:uniaodavitoria:morro-da-cruz",
-     "title": "Morro da Cruz em Porto União",
-     "city": "União da Vitória",
-     "uf": "PR",
-     "km": 7.4,
      "online": true,
      "lat": -26.2406,
      "lon": -51.03798

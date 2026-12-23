@@ -1,7 +1,7 @@
 {
  "source": "DER-PR (WebGIS/WFS)",
  "source_url": "https://sider.der.pr.gov.br/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=derpr:VGEOOCORRENCIA&outputFormat=application/json",
- "fetched_at": "2026-12-22T17:05:36+00:00",
+ "fetched_at": "2026-12-23T16:52:31+00:00",
  "count": 8,
  "occurrences": [
   {
@@ -83,10 +83,10 @@
      "title": "Avenida Distrito Federal em Paranavaí",
      "city": "Paranavaí",
      "uf": "PR",
-     "km": 62.1,
+     "km": 61.6,
      "online": true,
-     "lat": -23.0814398,
-     "lon": -52.4650255
+     "lat": -23.0925681,
+     "lon": -52.469317
     },
     {
      "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
@@ -179,20 +179,20 @@
      "title": "Avenida Distrito Federal em Paranavaí",
      "city": "Paranavaí",
      "uf": "PR",
-     "km": 127.7,
+     "km": 127.5,
      "online": true,
-     "lat": -23.0814398,
-     "lon": -52.4650255
+     "lat": -23.0925681,
+     "lon": -52.469317
     },
     {
-     "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
-     "title": "Avenida Gov. Munhoz da Rocha em Loanda",
-     "city": "Loanda",
+     "id": "pdc:umuarama:av-parana-x-av-apucarana",
+     "title": "Av. Paraná x Av. Apucarana em Umuarama",
+     "city": "Umuarama",
      "uf": "PR",
-     "km": 193.2,
-     "online": false,
-     "lat": -22.93209,
-     "lon": -53.10025
+     "km": 186.4,
+     "online": true,
+     "lat": -23.7675018,
+     "lon": -53.2013949
     }
    ]
   },
@@ -227,10 +227,10 @@
      "title": "Avenida Distrito Federal em Paranavaí",
      "city": "Paranavaí",
      "uf": "PR",
-     "km": 205.7,
+     "km": 205.2,
      "online": true,
-     "lat": -23.0814398,
-     "lon": -52.4650255
+     "lat": -23.0925681,
+     "lon": -52.469317
     },
     {
      "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",

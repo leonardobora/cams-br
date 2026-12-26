@@ -1,7 +1,7 @@
 {
  "source": "DER-PR (WebGIS/WFS)",
  "source_url": "https://sider.der.pr.gov.br/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=derpr:VGEOOCORRENCIA&outputFormat=application/json",
- "fetched_at": "2026-12-25T16:51:05+00:00",
+ "fetched_at": "2026-12-26T15:56:16+00:00",
  "count": 8,
  "occurrences": [
   {
@@ -83,10 +83,10 @@
      "title": "Avenida Distrito Federal em Paranavaí",
      "city": "Paranavaí",
      "uf": "PR",
-     "km": 62.0,
+     "km": 62.1,
      "online": true,
-     "lat": -23.084465,
-     "lon": -52.4662165
+     "lat": -23.0829545,
+     "lon": -52.4656234
     },
     {
      "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
@@ -133,8 +133,8 @@
      "uf": "PR",
      "km": 127.7,
      "online": true,
-     "lat": -23.084465,
-     "lon": -52.4662165
+     "lat": -23.0829545,
+     "lon": -52.4656234
     },
     {
      "id": "pdc:loanda:avenida-gov-munhoz-da-rocha",
@@ -181,8 +181,8 @@
      "uf": "PR",
      "km": 205.6,
      "online": true,
-     "lat": -23.084465,
-     "lon": -52.4662165
+     "lat": -23.0829545,
+     "lon": -52.4656234
     },
     {
      "id": "pdc:uniaodavitoria:praca-do-chafarizestacao",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:29:05+00:00",
+ "generated_at": "2026-12-28T20:19:10+00:00",
  "count": 136,
  "online": 102,
  "by_uf": {
@@ -30,7 +30,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:48+00:00"
+    "checked_at": "2026-12-28T20:16:59+00:00"
    }
   },
   {
@@ -54,11 +54,10 @@
    },
    "geo_precision": "nominatim/poi",
    "status": {
-    "ok": true,
-    "http": 200,
-    "segments": 7,
-    "playlist_age_s": 4,
-    "checked_at": "2026-12-27T16:27:48+00:00"
+    "ok": false,
+    "http": 404,
+    "reason": "variante m3u8 falhou",
+    "checked_at": "2026-12-28T20:16:59+00:00"
    }
   },
   {
@@ -85,8 +84,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 3,
-    "checked_at": "2026-12-27T16:27:50+00:00"
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-28T20:17:08+00:00"
    }
   },
   {
@@ -111,7 +110,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:49+00:00"
+    "checked_at": "2026-12-28T20:17:07+00:00"
    }
   },
   {
@@ -136,7 +135,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:49+00:00"
+    "checked_at": "2026-12-28T20:17:07+00:00"
    }
   },
   {
@@ -164,7 +163,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 2,
-    "checked_at": "2026-12-27T16:27:49+00:00"
+    "checked_at": "2026-12-28T20:17:07+00:00"
    }
   },
   {
@@ -191,8 +190,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 8,
-    "checked_at": "2026-12-27T16:27:51+00:00"
+    "playlist_age_s": 7,
+    "checked_at": "2026-12-28T20:17:10+00:00"
    }
   },
   {
@@ -202,8 +201,8 @@
    "subtitle": "Guaratuba",
    "city": "Guaratuba",
    "uf": "PR",
-   "lat": -25.9185633,
-   "lon": -48.5865053,
+   "lat": -25.9077453,
+   "lon": -48.580347,
    "source": "Portal da Cidade Guaratuba",
    "source_url": "https://guaratuba.portaldacidade.com/cameras-ao-vivo/av-parana-radio-alternativa-879-fm",
    "play": {
@@ -219,8 +218,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 13,
-    "checked_at": "2026-12-27T16:27:52+00:00"
+    "playlist_age_s": 9,
+    "checked_at": "2026-12-28T20:17:11+00:00"
    }
   },
   {
@@ -247,7 +246,7 @@
     "ok": false,
     "video": "13zCnA_kNHM",
     "youtube_title": "",
-    "checked_at": "2026-12-27T16:29:02+00:00"
+    "checked_at": "2026-12-28T20:19:07+00:00"
    }
   },
   {
@@ -274,8 +273,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 4,
-    "checked_at": "2026-12-27T16:27:56+00:00"
+    "playlist_age_s": 6,
+    "checked_at": "2026-12-28T20:17:15+00:00"
    }
   },
   {
@@ -302,8 +301,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 2,
-    "checked_at": "2026-12-27T16:27:54+00:00"
+    "playlist_age_s": 8,
+    "checked_at": "2026-12-28T20:17:13+00:00"
    }
   },
   {
@@ -328,7 +327,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:54+00:00"
+    "checked_at": "2026-12-28T20:17:13+00:00"
    }
   },
   {
@@ -356,7 +355,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 2,
-    "checked_at": "2026-12-27T16:27:53+00:00"
+    "checked_at": "2026-12-28T20:17:12+00:00"
    }
   },
   {
@@ -381,7 +380,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:57+00:00"
+    "checked_at": "2026-12-28T20:17:16+00:00"
    }
   },
   {
@@ -406,7 +405,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:57+00:00"
+    "checked_at": "2026-12-28T20:17:16+00:00"
    }
   },
   {
@@ -431,7 +430,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:57+00:00"
+    "checked_at": "2026-12-28T20:17:16+00:00"
    }
   },
   {
@@ -441,8 +440,8 @@
    "subtitle": "Loanda",
    "city": "Loanda",
    "uf": "PR",
-   "lat": -22.9266751,
-   "lon": -53.1417659,
+   "lat": -22.9267745,
+   "lon": -53.1417664,
    "source": "Portal da Cidade Loanda",
    "source_url": "https://loanda.portaldacidade.com/cameras-ao-vivo/avenida-parana-2",
    "play": {
@@ -456,7 +455,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:57+00:00"
+    "checked_at": "2026-12-28T20:17:16+00:00"
    }
   },
   {
@@ -481,7 +480,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:57+00:00"
+    "checked_at": "2026-12-28T20:17:16+00:00"
    }
   },
   {
@@ -491,8 +490,8 @@
    "subtitle": "Loanda",
    "city": "Loanda",
    "uf": "PR",
-   "lat": -22.9267745,
-   "lon": -53.1417664,
+   "lat": -22.9266751,
+   "lon": -53.1417659,
    "source": "Portal da Cidade Loanda",
    "source_url": "https://loanda.portaldacidade.com/cameras-ao-vivo/avenida-parana-4",
    "play": {
@@ -506,7 +505,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:27:57+00:00"
+    "checked_at": "2026-12-28T20:17:16+00:00"
    }
   },
   {
@@ -516,8 +515,8 @@
    "subtitle": "Paranavaí",
    "city": "Paranavaí",
    "uf": "PR",
-   "lat": -23.0829545,
-   "lon": -52.4656234,
+   "lat": -23.0860355,
+   "lon": -52.4668305,
    "source": "Portal da Cidade Paranavaí",
    "source_url": "https://paranavai.portaldacidade.com/cameras-ao-vivo/avenida-distrito-federal",
    "play": {
@@ -532,9 +531,9 @@
    "status": {
     "ok": true,
     "http": 200,
-    "segments": 7,
-    "playlist_age_s": 24,
-    "checked_at": "2026-12-27T16:27:57+00:00"
+    "segments": 1,
+    "playlist_age_s": -13,
+    "checked_at": "2026-12-28T20:17:16+00:00"
    }
   },
   {
@@ -561,8 +560,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 4,
-    "checked_at": "2026-12-27T16:27:58+00:00"
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-28T20:17:44+00:00"
    }
   },
   {
@@ -589,7 +588,7 @@
     "ok": false,
     "http": 502,
     "reason": "variante m3u8 falhou",
-    "checked_at": "2026-12-27T16:28:07+00:00"
+    "checked_at": "2026-12-28T20:17:54+00:00"
    }
   },
   {
@@ -616,8 +615,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 5,
-    "checked_at": "2026-12-27T16:28:44+00:00"
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-28T20:18:32+00:00"
    }
   },
   {
@@ -634,17 +633,17 @@
    "play": {
     "channel": "UClRZWniZ39tsF-LHcevWY1Q",
     "fallback_video": "bLLOk8Z8-iA",
-    "embed": "https://www.youtube-nocookie.com/embed/WPwrZPIF0ZE?autoplay=1&mute=1&playsinline=1&rel=0"
+    "embed": "https://www.youtube-nocookie.com/embed/V8Rr4erovPc?autoplay=1&mute=1&playsinline=1&rel=0"
    },
    "verify": {
     "channel": "UClRZWniZ39tsF-LHcevWY1Q",
-    "video": "WPwrZPIF0ZE"
+    "video": "V8Rr4erovPc"
    },
    "status": {
     "ok": false,
-    "video": "WPwrZPIF0ZE",
+    "video": "V8Rr4erovPc",
     "youtube_title": "",
-    "checked_at": "2026-12-27T16:29:04+00:00"
+    "checked_at": "2026-12-28T20:19:09+00:00"
    }
   },
   {
@@ -671,8 +670,8 @@
     "ok": true,
     "http": 200,
     "segments": 1,
-    "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:28:45+00:00"
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-28T20:18:33+00:00"
    }
   },
   {
@@ -699,8 +698,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 5,
-    "checked_at": "2026-12-27T16:28:50+00:00"
+    "playlist_age_s": 8,
+    "checked_at": "2026-12-28T20:18:38+00:00"
    }
   },
   {
@@ -725,7 +724,7 @@
    "status": {
     "ok": false,
     "reason": "player de terceiro (API privada)",
-    "checked_at": "2026-12-27T16:28:51+00:00"
+    "checked_at": "2026-12-28T20:18:39+00:00"
    }
   },
   {
@@ -752,8 +751,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 7,
-    "checked_at": "2026-12-27T16:28:51+00:00"
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-28T20:18:39+00:00"
    }
   },
   {
@@ -780,8 +779,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 5,
-    "checked_at": "2026-12-27T16:28:52+00:00"
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-28T20:18:41+00:00"
    }
   },
   {
@@ -807,9 +806,9 @@
    "status": {
     "ok": true,
     "http": 200,
-    "segments": 7,
-    "playlist_age_s": 5,
-    "checked_at": "2026-12-27T16:28:53+00:00"
+    "segments": 1,
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-28T20:18:42+00:00"
    }
   },
   {
@@ -836,8 +835,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 4,
-    "checked_at": "2026-12-27T16:28:54+00:00"
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-28T20:18:48+00:00"
    }
   },
   {
@@ -863,9 +862,9 @@
    "status": {
     "ok": true,
     "http": 200,
-    "segments": 7,
-    "playlist_age_s": 3,
-    "checked_at": "2026-12-27T16:28:55+00:00"
+    "segments": 1,
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-28T20:18:49+00:00"
    }
   },
   {
@@ -891,9 +890,9 @@
    "status": {
     "ok": true,
     "http": 200,
-    "segments": 7,
-    "playlist_age_s": 3,
-    "checked_at": "2026-12-27T16:28:55+00:00"
+    "segments": 1,
+    "playlist_age_s": -1,
+    "checked_at": "2026-12-28T20:18:54+00:00"
    }
   },
   {
@@ -925,7 +924,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:23:39+00:00"
+    "checked_at": "2026-12-28T20:11:53+00:00"
    }
   },
   {
@@ -957,7 +956,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:23:41+00:00"
+    "checked_at": "2026-12-28T20:11:56+00:00"
    }
   },
   {
@@ -988,8 +987,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:23:43+00:00"
+    "playlist_age_s": -1,
+    "checked_at": "2026-12-28T20:11:59+00:00"
    }
   },
   {
@@ -1017,11 +1016,10 @@
     "hls": "https://stream.conexaodctv.com.br/live/bc_ponto73_calzone/index.m3u8"
    },
    "status": {
-    "ok": true,
-    "http": 200,
-    "segments": 7,
-    "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:23:52+00:00"
+    "ok": false,
+    "http": 401,
+    "reason": "variante m3u8 falhou",
+    "checked_at": "2026-12-28T20:12:11+00:00"
    }
   },
   {
@@ -1053,7 +1051,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:23:54+00:00"
+    "checked_at": "2026-12-28T20:12:19+00:00"
    }
   },
   {
@@ -1084,8 +1082,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 4,
-    "checked_at": "2026-12-27T16:23:55+00:00"
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-28T20:12:21+00:00"
    }
   },
   {
@@ -1116,8 +1114,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 6,
-    "checked_at": "2026-12-27T16:24:01+00:00"
+    "playlist_age_s": 2,
+    "checked_at": "2026-12-28T20:12:29+00:00"
    }
   },
   {
@@ -1149,7 +1147,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:23:57+00:00"
+    "checked_at": "2026-12-28T20:12:24+00:00"
    }
   },
   {
@@ -1181,7 +1179,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:02+00:00"
+    "checked_at": "2026-12-28T20:12:31+00:00"
    }
   },
   {
@@ -1212,7 +1210,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:24:05+00:00"
+    "checked_at": "2026-12-28T20:12:35+00:00"
    }
   },
   {
@@ -1243,7 +1241,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:24:12+00:00"
+    "checked_at": "2026-12-28T20:12:44+00:00"
    }
   },
   {
@@ -1274,7 +1272,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:24:20+00:00"
+    "checked_at": "2026-12-28T20:12:53+00:00"
    }
   },
   {
@@ -1306,7 +1304,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:30+00:00"
+    "checked_at": "2026-12-28T20:13:04+00:00"
    }
   },
   {
@@ -1337,7 +1335,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:24:59+00:00"
+    "checked_at": "2026-12-28T20:13:43+00:00"
    }
   },
   {
@@ -1369,7 +1367,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:07+00:00"
+    "checked_at": "2026-12-28T20:13:51+00:00"
    }
   },
   {
@@ -1401,7 +1399,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:29+00:00"
+    "checked_at": "2026-12-28T20:14:21+00:00"
    }
   },
   {
@@ -1432,7 +1430,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:25:39+00:00"
+    "checked_at": "2026-12-28T20:14:25+00:00"
    }
   },
   {
@@ -1464,7 +1462,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:47+00:00"
+    "checked_at": "2026-12-28T20:14:33+00:00"
    }
   },
   {
@@ -1496,7 +1494,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:48+00:00"
+    "checked_at": "2026-12-28T20:14:35+00:00"
    }
   },
   {
@@ -1527,7 +1525,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:25:57+00:00"
+    "checked_at": "2026-12-28T20:14:47+00:00"
    }
   },
   {
@@ -1558,7 +1556,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:26:05+00:00"
+    "checked_at": "2026-12-28T20:14:56+00:00"
    }
   },
   {
@@ -1589,7 +1587,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:26:12+00:00"
+    "checked_at": "2026-12-28T20:15:04+00:00"
    }
   },
   {
@@ -1621,7 +1619,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:26:39+00:00"
+    "checked_at": "2026-12-28T20:15:30+00:00"
    }
   },
   {
@@ -1652,7 +1650,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:26:41+00:00"
+    "checked_at": "2026-12-28T20:15:32+00:00"
    }
   },
   {
@@ -1683,8 +1681,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:26:50+00:00"
+    "playlist_age_s": -1,
+    "checked_at": "2026-12-28T20:15:43+00:00"
    }
   },
   {
@@ -1716,7 +1714,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:26:53+00:00"
+    "checked_at": "2026-12-28T20:15:47+00:00"
    }
   },
   {
@@ -1747,7 +1745,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:26:58+00:00"
+    "checked_at": "2026-12-28T20:15:54+00:00"
    }
   },
   {
@@ -1778,8 +1776,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 2,
-    "checked_at": "2026-12-27T16:27:06+00:00"
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-28T20:16:03+00:00"
    }
   },
   {
@@ -1810,8 +1808,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:27:07+00:00"
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-28T20:16:05+00:00"
    }
   },
   {
@@ -1843,7 +1841,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:27:38+00:00"
+    "checked_at": "2026-12-28T20:16:47+00:00"
    }
   },
   {
@@ -1875,7 +1873,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:49+00:00"
+    "checked_at": "2026-12-28T20:14:37+00:00"
    }
   },
   {
@@ -1907,7 +1905,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:32+00:00"
+    "checked_at": "2026-12-28T20:13:07+00:00"
    }
   },
   {
@@ -1938,8 +1936,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:24:34+00:00"
+    "playlist_age_s": -1,
+    "checked_at": "2026-12-28T20:13:09+00:00"
    }
   },
   {
@@ -1970,8 +1968,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:35+00:00"
+    "playlist_age_s": -1,
+    "checked_at": "2026-12-28T20:13:12+00:00"
    }
   },
   {
@@ -2003,7 +2001,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:36+00:00"
+    "checked_at": "2026-12-28T20:13:14+00:00"
    }
   },
   {
@@ -2035,7 +2033,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:38+00:00"
+    "checked_at": "2026-12-28T20:13:16+00:00"
    }
   },
   {
@@ -2067,7 +2065,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:24:39+00:00"
+    "checked_at": "2026-12-28T20:13:18+00:00"
    }
   },
   {
@@ -2098,8 +2096,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:41+00:00"
+    "playlist_age_s": -1,
+    "checked_at": "2026-12-28T20:13:20+00:00"
    }
   },
   {
@@ -2131,7 +2129,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:43+00:00"
+    "checked_at": "2026-12-28T20:13:24+00:00"
    }
   },
   {
@@ -2163,7 +2161,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:44+00:00"
+    "checked_at": "2026-12-28T20:13:25+00:00"
    }
   },
   {
@@ -2195,7 +2193,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:51+00:00"
+    "checked_at": "2026-12-28T20:14:39+00:00"
    }
   },
   {
@@ -2227,7 +2225,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:52+00:00"
+    "checked_at": "2026-12-28T20:14:42+00:00"
    }
   },
   {
@@ -2258,8 +2256,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 5,
-    "checked_at": "2026-12-27T16:26:54+00:00"
+    "playlist_age_s": 3,
+    "checked_at": "2026-12-28T20:15:49+00:00"
    }
   },
   {
@@ -2286,8 +2284,8 @@
     "ok": true,
     "http": 200,
     "segments": 1,
-    "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:27:44+00:00"
+    "playlist_age_s": -1,
+    "checked_at": "2026-12-28T20:16:55+00:00"
    }
   },
   {
@@ -2318,8 +2316,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 3,
-    "checked_at": "2026-12-27T16:25:54+00:00"
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-28T20:14:44+00:00"
    }
   },
   {
@@ -2351,7 +2349,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:31+00:00"
+    "checked_at": "2026-12-28T20:13:05+00:00"
    }
   },
   {
@@ -2382,8 +2380,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:56+00:00"
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-28T20:14:45+00:00"
    }
   },
   {
@@ -2414,7 +2412,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:27:10+00:00"
+    "checked_at": "2026-12-28T20:16:09+00:00"
    }
   },
   {
@@ -2445,7 +2443,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:27:19+00:00"
+    "checked_at": "2026-12-28T20:16:20+00:00"
    }
   },
   {
@@ -2477,7 +2475,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:27:39+00:00"
+    "checked_at": "2026-12-28T20:16:49+00:00"
    }
   },
   {
@@ -2508,7 +2506,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:24:47+00:00"
+    "checked_at": "2026-12-28T20:13:29+00:00"
    }
   },
   {
@@ -2539,8 +2537,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 3,
-    "checked_at": "2026-12-27T16:25:28+00:00"
+    "playlist_age_s": -3,
+    "checked_at": "2026-12-28T20:14:16+00:00"
    }
   },
   {
@@ -2572,7 +2570,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:27:28+00:00"
+    "checked_at": "2026-12-28T20:16:30+00:00"
    }
   },
   {
@@ -2603,8 +2601,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:26:30+00:00"
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-28T20:15:19+00:00"
    }
   },
   {
@@ -2636,7 +2634,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:08+00:00"
+    "checked_at": "2026-12-28T20:13:53+00:00"
    }
   },
   {
@@ -2668,7 +2666,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:09+00:00"
+    "checked_at": "2026-12-28T20:13:55+00:00"
    }
   },
   {
@@ -2700,7 +2698,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:11+00:00"
+    "checked_at": "2026-12-28T20:13:56+00:00"
    }
   },
   {
@@ -2732,7 +2730,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:26:56+00:00"
+    "checked_at": "2026-12-28T20:15:51+00:00"
    }
   },
   {
@@ -2764,7 +2762,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:23:59+00:00"
+    "checked_at": "2026-12-28T20:12:26+00:00"
    }
   },
   {
@@ -2796,7 +2794,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:26:49+00:00"
+    "checked_at": "2026-12-28T20:15:41+00:00"
    }
   },
   {
@@ -2828,7 +2826,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:03+00:00"
+    "checked_at": "2026-12-28T20:12:33+00:00"
    }
   },
   {
@@ -2860,7 +2858,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:28+00:00"
+    "checked_at": "2026-12-28T20:13:02+00:00"
    }
   },
   {
@@ -2891,8 +2889,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 6,
-    "checked_at": "2026-12-27T16:24:46+00:00"
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-28T20:13:27+00:00"
    }
   },
   {
@@ -2924,7 +2922,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:58+00:00"
+    "checked_at": "2026-12-28T20:13:41+00:00"
    }
   },
   {
@@ -2956,7 +2954,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:26:27+00:00"
+    "checked_at": "2026-12-28T20:15:14+00:00"
    }
   },
   {
@@ -2987,8 +2985,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 4,
-    "checked_at": "2026-12-27T16:27:29+00:00"
+    "playlist_age_s": 6,
+    "checked_at": "2026-12-28T20:16:32+00:00"
    }
   },
   {
@@ -3019,8 +3017,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:27:41+00:00"
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-28T20:16:51+00:00"
    }
   },
   {
@@ -3052,7 +3050,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:12+00:00"
+    "checked_at": "2026-12-28T20:13:58+00:00"
    }
   },
   {
@@ -3084,7 +3082,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:13+00:00"
+    "checked_at": "2026-12-28T20:14:00+00:00"
    }
   },
   {
@@ -3116,7 +3114,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:15+00:00"
+    "checked_at": "2026-12-28T20:14:01+00:00"
    }
   },
   {
@@ -3148,7 +3146,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:25:16+00:00"
+    "checked_at": "2026-12-28T20:14:03+00:00"
    }
   },
   {
@@ -3179,7 +3177,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:25:18+00:00"
+    "checked_at": "2026-12-28T20:14:05+00:00"
    }
   },
   {
@@ -3210,8 +3208,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 2,
-    "checked_at": "2026-12-27T16:25:25+00:00"
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-28T20:14:13+00:00"
    }
   },
   {
@@ -3243,7 +3241,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:25:26+00:00"
+    "checked_at": "2026-12-28T20:14:15+00:00"
    }
   },
   {
@@ -3271,10 +3269,11 @@
     "hls": "https://stream.conexaodctv.com.br/live/itapema_orla_canto_praia/index.m3u8"
    },
    "status": {
-    "ok": false,
-    "http": 404,
-    "reason": "master 404",
-    "checked_at": "2026-12-27T16:25:31+00:00"
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-28T20:14:23+00:00"
    }
   },
   {
@@ -3302,10 +3301,11 @@
     "hls": "https://stream.conexaodctv.com.br/live/itapema_ponte_suspiro/index.m3u8"
    },
    "status": {
-    "ok": false,
-    "http": 404,
-    "reason": "master 404",
-    "checked_at": "2026-12-27T16:26:20+00:00"
+    "ok": true,
+    "http": 200,
+    "segments": 7,
+    "playlist_age_s": 6,
+    "checked_at": "2026-12-28T20:15:12+00:00"
    }
   },
   {
@@ -3337,7 +3337,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:27:26+00:00"
+    "checked_at": "2026-12-28T20:16:28+00:00"
    }
   },
   {
@@ -3368,8 +3368,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 0,
-    "checked_at": "2026-12-27T16:24:54+00:00"
+    "playlist_age_s": 1,
+    "checked_at": "2026-12-28T20:13:37+00:00"
    }
   },
   {
@@ -3401,7 +3401,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 2,
-    "checked_at": "2026-12-27T16:24:56+00:00"
+    "checked_at": "2026-12-28T20:13:40+00:00"
    }
   },
   {
@@ -3433,7 +3433,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:26:51+00:00"
+    "checked_at": "2026-12-28T20:15:46+00:00"
    }
   },
   {
@@ -3464,8 +3464,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:27:18+00:00"
+    "playlist_age_s": 0,
+    "checked_at": "2026-12-28T20:16:17+00:00"
    }
   },
   {
@@ -3496,8 +3496,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 7,
-    "checked_at": "2026-12-27T16:23:49+00:00"
+    "playlist_age_s": 6,
+    "checked_at": "2026-12-28T20:12:08+00:00"
    }
   },
   {
@@ -3529,7 +3529,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 8,
-    "checked_at": "2026-12-27T16:26:28+00:00"
+    "checked_at": "2026-12-28T20:15:16+00:00"
    }
   },
   {
@@ -3560,8 +3560,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 4,
-    "checked_at": "2026-12-27T16:27:42+00:00"
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-28T20:16:53+00:00"
    }
   },
   {
@@ -3592,7 +3592,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:27:31+00:00"
+    "checked_at": "2026-12-28T20:16:35+00:00"
    }
   },
   {
@@ -3624,7 +3624,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 6,
-    "checked_at": "2026-12-27T16:23:51+00:00"
+    "checked_at": "2026-12-28T20:12:09+00:00"
    }
   },
   {
@@ -3656,7 +3656,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 3,
-    "checked_at": "2026-12-27T16:23:44+00:00"
+    "checked_at": "2026-12-28T20:12:02+00:00"
    }
   },
   {
@@ -3687,8 +3687,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 7,
-    "checked_at": "2026-12-27T16:23:46+00:00"
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-28T20:12:04+00:00"
    }
   },
   {
@@ -3720,7 +3720,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 2,
-    "checked_at": "2026-12-27T16:23:47+00:00"
+    "checked_at": "2026-12-28T20:12:06+00:00"
    }
   },
   {
@@ -3751,7 +3751,7 @@
     "ok": false,
     "http": 404,
     "reason": "master 404",
-    "checked_at": "2026-12-27T16:26:31+00:00"
+    "checked_at": "2026-12-28T20:15:22+00:00"
    }
   },
   {
@@ -3783,7 +3783,7 @@
     "http": 200,
     "segments": 7,
     "playlist_age_s": 1,
-    "checked_at": "2026-12-27T16:26:57+00:00"
+    "checked_at": "2026-12-28T20:15:52+00:00"
    }
   },
   {
@@ -3810,7 +3810,7 @@
     "ok": false,
     "http": 404,
     "reason": "variante m3u8 falhou",
-    "checked_at": "2026-12-27T16:27:59+00:00"
+    "checked_at": "2026-12-28T20:17:46+00:00"
    }
   },
   {
@@ -3837,8 +3837,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 11,
-    "checked_at": "2026-12-27T16:28:06+00:00"
+    "playlist_age_s": 5,
+    "checked_at": "2026-12-28T20:17:52+00:00"
    }
   },
   {
@@ -3866,8 +3866,8 @@
     "ok": true,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 27,
-    "checked_at": "2026-12-27T16:28:56+00:00"
+    "frame_age_s": 106,
+    "checked_at": "2026-12-28T20:18:58+00:00"
    }
   },
   {
@@ -3895,8 +3895,8 @@
     "ok": true,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 28,
-    "checked_at": "2026-12-27T16:28:57+00:00"
+    "frame_age_s": 107,
+    "checked_at": "2026-12-28T20:19:00+00:00"
    }
   },
   {
@@ -3924,8 +3924,8 @@
     "ok": true,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 28,
-    "checked_at": "2026-12-27T16:28:58+00:00"
+    "frame_age_s": 263,
+    "checked_at": "2026-12-28T20:19:01+00:00"
    }
   },
   {
@@ -3953,8 +3953,8 @@
     "ok": true,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 27,
-    "checked_at": "2026-12-27T16:28:58+00:00"
+    "frame_age_s": 107,
+    "checked_at": "2026-12-28T20:19:01+00:00"
    }
   },
   {
@@ -3982,8 +3982,8 @@
     "ok": true,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 27,
-    "checked_at": "2026-12-27T16:28:59+00:00"
+    "frame_age_s": 108,
+    "checked_at": "2026-12-28T20:19:03+00:00"
    }
   },
   {
@@ -4011,8 +4011,8 @@
     "ok": true,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 28,
-    "checked_at": "2026-12-27T16:29:00+00:00"
+    "frame_age_s": 263,
+    "checked_at": "2026-12-28T20:19:04+00:00"
    }
   },
   {
@@ -4040,8 +4040,8 @@
     "ok": true,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 28,
-    "checked_at": "2026-12-27T16:29:00+00:00"
+    "frame_age_s": 263,
+    "checked_at": "2026-12-28T20:19:05+00:00"
    }
   },
   {
@@ -4069,8 +4069,8 @@
     "ok": true,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 28,
-    "checked_at": "2026-12-27T16:29:01+00:00"
+    "frame_age_s": 109,
+    "checked_at": "2026-12-28T20:19:06+00:00"
    }
   },
   {
@@ -4098,8 +4098,8 @@
     "ok": false,
     "http": 200,
     "content_type": "image/jpeg",
-    "frame_age_s": 1109629,
-    "checked_at": "2026-12-27T16:29:02+00:00"
+    "frame_age_s": 1209833,
+    "checked_at": "2026-12-28T20:19:06+00:00"
    }
   },
   {
@@ -4130,8 +4130,8 @@
     "ok": true,
     "http": 200,
     "segments": 7,
-    "playlist_age_s": 6,
-    "checked_at": "2026-12-27T16:27:09+00:00"
+    "playlist_age_s": 4,
+    "checked_at": "2026-12-28T20:16:07+00:00"
    }
   }
  ]
